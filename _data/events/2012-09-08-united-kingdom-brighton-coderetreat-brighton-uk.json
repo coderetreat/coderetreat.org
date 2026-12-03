@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Brighton, UK",
+  "description": "As part of the Brighton Digital Festival we having a coderetreat on the 8th September. All are welcome no matter what your poison C#, Javascript, Ruby, etc.\n\nJust turn up, bring a laptop, your IDE du jour and lets have some fun.\n\nVisit coderetreat.brightonalt.net for more info and booking.\n\nor follow @CoderetreatBri for more news",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-brighton-uk",
+  "spoken_language": "",
+  "moderators": [{ "name": "Patrick Hastings" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Brighton",
+    "coordinates": { "latitude": 50.82838, "longitude": -0.13947 }
+  },
+  "date": {
+    "start": "2012-09-08T08:00:00+01:00",
+    "end": "2012-09-08T18:00:00+01:00"
+  }
+}

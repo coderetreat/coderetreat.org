@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Prague - Czech Republic",
+  "description": "Second Coderetreat in Czech Republic.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-prague-czech-republic",
+  "spoken_language": "",
+  "moderators": [{ "name": "Marian Schubert, Aleš Roubíček, Michal Těhník" }],
+  "location": {
+    "country": "Czech Republic",
+    "city": "Prague",
+    "coordinates": { "latitude": 50.08804, "longitude": 14.42076 }
+  },
+  "date": {
+    "start": "2012-04-21T08:00:00+02:00",
+    "end": "2012-04-21T17:00:00+02:00"
+  }
+}

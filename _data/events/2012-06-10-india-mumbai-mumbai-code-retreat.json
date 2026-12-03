@@ -1,0 +1,16 @@
+{
+  "title": "Mumbai Code Retreat",
+  "description": "Venkat Subramaniam will be facilitating a code retreat in Mumbai on 10th June 2013 @ Directi Plex, Andheri, Mumbai.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/mumbai-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Naresh Jain" }],
+  "location": {
+    "country": "India",
+    "city": "Mumbai",
+    "coordinates": { "latitude": 19.07283, "longitude": 72.88261 }
+  },
+  "date": {
+    "start": "2012-06-10T10:00:00+05:30",
+    "end": "2012-06-10T17:00:00+05:30"
+  }
+}

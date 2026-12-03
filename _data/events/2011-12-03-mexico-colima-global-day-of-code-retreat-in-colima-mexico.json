@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Colima, Mexico",
+  "description": "Crowd Interactive will be hosting Global Day of Code Retreat in Colima, Mexico.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-colima-mexico",
+  "spoken_language": "",
+  "moderators": [{ "name": "Crowd Interactive" }],
+  "location": {
+    "country": "Mexico",
+    "city": "Colima",
+    "coordinates": { "latitude": 19.24473, "longitude": -103.7127 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00-06:00",
+    "end": "2011-12-03T19:00:00-06:00"
+  }
+}

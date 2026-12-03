@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreat Denver",
+  "description": "All skill levels welcome! Come work on your craft with us for a day in Denver!\n\nRegistration and details | here",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-denver",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jim Denton" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Denver, CO",
+    "coordinates": { "latitude": 39.73915, "longitude": -104.9847 }
+  },
+  "date": {
+    "start": "2012-09-29T08:30:00-06:00",
+    "end": "2012-09-29T17:30:00-06:00"
+  }
+}

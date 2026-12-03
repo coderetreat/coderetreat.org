@@ -1,0 +1,16 @@
+{
+  "title": "GDCR Glasgow",
+  "description": "Global Day of Code Retreat event in Glasgow, UK",
+  "url": "https://web.archive.org/http://coderetreat.org/events/gdcr-glasgow",
+  "spoken_language": "",
+  "moderators": [{ "name": "Adrian Mowat" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Glasgow",
+    "coordinates": { "latitude": 55.86515, "longitude": -4.25763 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+00:00",
+    "end": "2011-12-03T23:59:00+00:00"
+  }
+}

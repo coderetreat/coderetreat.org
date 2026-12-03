@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Delhi",
+  "description": "Details TBA as the date approaches",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-delhi",
+  "spoken_language": "",
+  "moderators": [{ "name": "Niranjan Paranjape" }],
+  "location": {
+    "country": "India",
+    "city": "Delhi",
+    "coordinates": { "latitude": 28.65195, "longitude": 77.23149 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+05:30",
+    "end": "2011-12-03T23:59:00+05:30"
+  }
+}

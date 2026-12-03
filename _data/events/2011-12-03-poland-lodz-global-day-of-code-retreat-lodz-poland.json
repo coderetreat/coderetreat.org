@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat, Łódź, Poland",
+  "description": "First time in Łódź. Code retreat is here!\nTo join please answer this post in lodz-jug google group.\nhttp://bit.ly/juglodz-code-retreat-signup",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-d-poland",
+  "spoken_language": "",
+  "moderators": [{ "name": "JUG Łódź" }],
+  "location": {
+    "country": "Poland",
+    "city": "Łódź",
+    "coordinates": { "latitude": 51.77058, "longitude": 19.47395 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

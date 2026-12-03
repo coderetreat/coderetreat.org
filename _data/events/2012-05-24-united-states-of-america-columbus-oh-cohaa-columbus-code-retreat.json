@@ -1,0 +1,16 @@
+{
+  "title": "COHAA - Columbus Code Retreat",
+  "description": "Join us for a code retreat in conjunction with the COHAA's Path to Craftsmanship and Path to Agility conferences.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/cohaa-columbus-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "toddkaufman" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Columbus, OH",
+    "coordinates": { "latitude": 39.96118, "longitude": -82.99879 }
+  },
+  "date": {
+    "start": "2012-05-24T09:30:00-04:00",
+    "end": "2012-05-24T16:30:00-04:00"
+  }
+}

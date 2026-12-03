@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Barcelona / Spain",
+  "description": "Taking part of GDCR12 initative, we will drive a full day Coderetreat at Barcelona, Spain at Dec 8th 2012.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-barcelona",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jaume Jornet" }],
+  "location": {
+    "country": "Spain",
+    "city": "Barcelona",
+    "coordinates": { "latitude": 41.38879, "longitude": 2.15899 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00+01:00",
+    "end": "2012-12-08T23:59:00+01:00"
+  }
+}

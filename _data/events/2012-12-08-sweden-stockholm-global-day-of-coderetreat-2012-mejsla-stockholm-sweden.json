@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 @ Mejsla - Stockholm / Sweden",
+  "description": "Coderetreat at Mejslas cosy loft in the center of Stockholm. Breakfast from 8.30 am, lunch of course and some post retreat beer. Language - Swedish. Sign up using instruction on web site.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-mejsla-stockholm-sweden",
+  "spoken_language": "",
+  "moderators": [{ "name": "Pontus Bergöö" }],
+  "location": {
+    "country": "Sweden",
+    "city": "Stockholm",
+    "coordinates": { "latitude": 59.32938, "longitude": 18.06871 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+01:00",
+    "end": "2012-12-08T16:00:00+01:00"
+  }
+}

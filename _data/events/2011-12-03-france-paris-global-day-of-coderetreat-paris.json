@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat Paris",
+  "description": "Come participate to the global day of coderetreat in Paris, France hosted by Xebia, lunch provided by Arolla, and with the Paris Software Craftsmanship Community on Saturday 3rd December 2011.\nRegist …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-paris",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jean-Laurent de Morlhon" }],
+  "location": {
+    "country": "France",
+    "city": "Paris",
+    "coordinates": { "latitude": 48.85341, "longitude": 2.3488 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T17:00:00+01:00"
+  }
+}

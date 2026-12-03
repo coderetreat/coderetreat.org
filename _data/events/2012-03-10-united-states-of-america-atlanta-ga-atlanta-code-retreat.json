@@ -1,0 +1,18 @@
+{
+  "title": "Atlanta Code Retreat",
+  "description": "Coderetreat is a day-long, intensive practice event focused on the fundamentals of software development and design.The unique coderetreat format (which eliminates the pressure of 'getting things done' and focuses on practicing basic principles of good design) has proven to be a highly effective (and fun) means of skill improvement.\nYou only need to bring a laptop with the development tools you require to write code using your chosen programming languages.\nCheck out coderetreat.org for further details on what to expect.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/atlanta-code-retreat",
+  "spoken_language": "",
+  "moderators": [
+    { "name": "Jonathan Wallace, Eric Tipton and Sthitha Garapaty" }
+  ],
+  "location": {
+    "country": "United States of America",
+    "city": "Atlanta, GA",
+    "coordinates": { "latitude": 33.749, "longitude": -84.38798 }
+  },
+  "date": {
+    "start": "2012-03-10T08:30:00-05:00",
+    "end": "2012-03-10T18:00:00-05:00"
+  }
+}

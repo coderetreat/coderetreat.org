@@ -1,0 +1,16 @@
+{
+  "title": "First Code Retreat of Ruby User Group Nuremberg",
+  "description": "First Code Retreat of the Ruby / Rails User Group Nuremberg. The Code Retreat is not limited to ruby!\n\nPlease register on the XING-Event-Page",
+  "url": "https://web.archive.org/http://coderetreat.org/events/first-code-retreat-of-ruby-user-group-nuremberg",
+  "spoken_language": "",
+  "moderators": [{ "name": "Marco Emrich" }],
+  "location": {
+    "country": "Germany",
+    "city": "Nuremberg",
+    "coordinates": { "latitude": 49.45421, "longitude": 11.07752 }
+  },
+  "date": {
+    "start": "2012-07-21T09:00:00+02:00",
+    "end": "2012-07-21T17:00:00+02:00"
+  }
+}

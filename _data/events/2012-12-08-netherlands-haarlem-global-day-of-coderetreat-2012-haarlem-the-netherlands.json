@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Haarlem / The Netherlands",
+  "description": "Join us for the Global Day of Code Retreat 2012 at the iPROFS office in Haarlem.\nRSVP here: http://global-code-retreat-haarlem.eventzilla.net/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-haarlem-the-netherlands",
+  "spoken_language": "",
+  "moderators": [{ "name": "Bart Bakker" }],
+  "location": {
+    "country": "Netherlands",
+    "city": "Haarlem",
+    "coordinates": { "latitude": 52.38084, "longitude": 4.63683 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+01:00",
+    "end": "2012-12-08T17:00:00+01:00"
+  }
+}

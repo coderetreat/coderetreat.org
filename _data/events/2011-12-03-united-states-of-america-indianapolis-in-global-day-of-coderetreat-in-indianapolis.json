@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Indianapolis",
+  "description": "Register at http://coderetreatindy.eventbrite.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-indianapolis",
+  "spoken_language": "",
+  "moderators": [{ "name": "Aaron Lerch" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Indianapolis, IN",
+    "coordinates": { "latitude": 39.76838, "longitude": -86.15804 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-05:00",
+    "end": "2011-12-03T23:59:00-05:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global day of Coderetreat in Tenerife, Spain",
+  "description": "Will be most likely in Santa Cruz",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-tenerife-spain",
+  "spoken_language": "",
+  "moderators": [{ "name": "Carlos Ble" }],
+  "location": {
+    "country": "Spain",
+    "city": "Santa Cruz de Tenerife",
+    "coordinates": { "latitude": 28.46824, "longitude": -16.25462 }
+  },
+  "date": {
+    "start": "2011-12-03T11:00:00+00:00",
+    "end": "2011-12-03T15:00:00+00:00"
+  }
+}

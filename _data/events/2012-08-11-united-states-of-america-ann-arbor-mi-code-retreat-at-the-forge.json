@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat at the Forge",
+  "description": "All software developers are invited to join Pillar at our new Ann Arbor facility, the Forge, located in the historic Northern Brewery building for a day of software development practice. There is no charge, and the day includes continental breakfast and a nice lunch.\nIf possible, bring a laptop with your favorite software development tools. If you can't bring one, don't worry - we'll be pair programming so you will be able to work on someone else's computer.\nRead more about the Forge here or follow it at @forgea2",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-at-the-forge",
+  "spoken_language": "",
+  "moderators": [{ "name": "Pillar Technology" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Ann Arbor, MI",
+    "coordinates": { "latitude": 42.27756, "longitude": -83.74088 }
+  },
+  "date": {
+    "start": "2012-08-11T09:00:00-04:00",
+    "end": "2012-08-11T16:00:00-04:00"
+  }
+}

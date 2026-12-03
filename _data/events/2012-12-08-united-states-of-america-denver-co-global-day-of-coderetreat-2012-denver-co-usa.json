@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Denver, CO / USA",
+  "description": "RSVP at http://www.eventbrite.com/event/4550247914",
+  "url": "https://web.archive.org/http://coderetreat.org/events/denver-boulder-code-retreat-dec-global",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jim Denton / Cory Flanigan" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Denver, CO",
+    "coordinates": { "latitude": 39.73915, "longitude": -104.9847 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-07:00",
+    "end": "2012-12-08T17:30:00-07:00"
+  }
+}

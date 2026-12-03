@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreat POA",
+  "description": "The first CodeRetreat in Porto Alegre, Brazil",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-poa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Marcos Castilho" }],
+  "location": {
+    "country": "Brazil",
+    "city": "Porto Alegre",
+    "coordinates": { "latitude": -30.03283, "longitude": -51.23019 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00-02:00",
+    "end": "2012-12-08T23:59:00-02:00"
+  }
+}

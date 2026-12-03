@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Toulouse",
+  "description": "This is the official coderetreat event for Toulouse France.\nThe event will be animated by Antoine Vernois.\nHosted and Sponsored by:\n\nDocDoku",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-toulouse",
+  "spoken_language": "",
+  "moderators": [{ "name": "florent.garin" }],
+  "location": {
+    "country": "France",
+    "city": "Toulouse",
+    "coordinates": { "latitude": 43.60426, "longitude": 1.44367 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

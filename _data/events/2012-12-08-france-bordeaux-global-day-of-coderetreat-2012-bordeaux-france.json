@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Bordeaux / France",
+  "description": "Global day of coderetreat",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-bordeaux",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jean-Baptiste Dusseaut" }],
+  "location": {
+    "country": "France",
+    "city": "Bordeaux",
+    "coordinates": { "latitude": 44.84124, "longitude": -0.58046 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00+01:00",
+    "end": "2012-12-08T23:59:00+01:00"
+  }
+}

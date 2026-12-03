@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Aberdeen",
+  "description": "On Saturday 21st April 2012 we host a code retreat in Aberdeen, Scotland at the University of Aberdeen.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-aberdeen",
+  "spoken_language": "",
+  "moderators": [{ "name": "Steven Milne" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Aberdeen",
+    "coordinates": { "latitude": 57.14369, "longitude": -2.09814 }
+  },
+  "date": {
+    "start": "2012-04-21T00:00:00+01:00",
+    "end": "2012-04-21T23:59:00+01:00"
+  }
+}

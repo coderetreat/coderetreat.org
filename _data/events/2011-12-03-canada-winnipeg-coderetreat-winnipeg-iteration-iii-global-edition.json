@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreat Winnipeg - Iteration III (Global Edition)",
+  "description": "Hone your skills with a full day of TDD and pair programming!\n\nPlease register at EventBrite",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/coderetreat-winnipeg-iteration-iii-global-edition",
+  "spoken_language": "",
+  "moderators": [{ "name": "Amir Barylko" }],
+  "location": {
+    "country": "Canada",
+    "city": "Winnipeg",
+    "coordinates": { "latitude": 49.8844, "longitude": -97.14704 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

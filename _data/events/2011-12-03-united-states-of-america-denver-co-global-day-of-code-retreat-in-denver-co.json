@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Denver, CO",
+  "description": "Please RSVP at http://www.eventbrite.com/event/2242350932/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-denver-co",
+  "spoken_language": "",
+  "moderators": [{ "name": "Prakash Murthy" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Denver, CO",
+    "coordinates": { "latitude": 39.73915, "longitude": -104.9847 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-07:00",
+    "end": "2011-12-03T23:59:00-07:00"
+  }
+}

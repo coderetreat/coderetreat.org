@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Sri Lanka",
+  "description": "Sri Lanka's very first coderetreat experience. More details coming soon",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-sri-lanka",
+  "spoken_language": "",
+  "moderators": [{ "name": "Shiran Ginige" }],
+  "location": {
+    "country": "Sri Lanka",
+    "city": "Colombo",
+    "coordinates": { "latitude": 6.93548, "longitude": 79.84868 }
+  },
+  "date": {
+    "start": "2012-06-02T09:00:00+05:30",
+    "end": "2012-06-02T17:00:00+05:30"
+  }
+}

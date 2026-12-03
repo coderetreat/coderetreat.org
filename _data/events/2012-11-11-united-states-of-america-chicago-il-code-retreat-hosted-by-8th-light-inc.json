@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat hosted by 8th Light, Inc.",
+  "description": "Please join us for a full day of intense code practice to better your craft at the 8th Light office.  This will be a full day of Code Retreat led by Corey Haines following the SCNA conference. http://scna.softwarecraftsmanship.org/  Bring your computer and your brain, we got the rest covered!  Lunch is provided.\nPlease register through Eventbrite:\nhttp://8thlightcoderetreat-eorg.eventbrite.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-hosted-by-8th-light-inc",
+  "spoken_language": "",
+  "moderators": [{ "name": "8th Light" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Chicago, IL",
+    "coordinates": { "latitude": 41.85003, "longitude": -87.65005 }
+  },
+  "date": {
+    "start": "2012-11-11T09:00:00-06:00",
+    "end": "2012-11-11T16:00:00-06:00"
+  }
+}

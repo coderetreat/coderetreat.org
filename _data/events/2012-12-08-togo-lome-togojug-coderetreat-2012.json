@@ -1,0 +1,16 @@
+{
+  "title": "TogoJUG Coderetreat 2012",
+  "description": "TogoJUG members will gather to share their passion for programming. JavaSE, JavaEE and JUnit will be awaiting for you.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/togojug-coderetreat-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Bertin Abiassi" }],
+  "location": {
+    "country": "Togo",
+    "city": "Lomé",
+    "coordinates": { "latitude": 6.12874, "longitude": 1.22154 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+00:00",
+    "end": "2012-12-08T16:00:00+00:00"
+  }
+}

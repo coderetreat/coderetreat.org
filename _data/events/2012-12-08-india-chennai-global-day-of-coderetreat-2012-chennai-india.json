@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Chennai / India",
+  "description": "Venue:  OrangeScape Technologies LimitedMap TIDEL Park, D Block, North Wing, 3rd Floor 4, Rajiv Gandhi Salai, Tharamani, Chennai 600 113.\nClick here for more detail http://jugchennai.in/coderetreat/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-chennai",
+  "spoken_language": "",
+  "moderators": [{ "name": "Rajmahendra Hegde" }],
+  "location": {
+    "country": "India",
+    "city": "Chennai",
+    "coordinates": { "latitude": 13.08784, "longitude": 80.27847 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+05:30",
+    "end": "2012-12-08T18:00:00+05:30"
+  }
+}

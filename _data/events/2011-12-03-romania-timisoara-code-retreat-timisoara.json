@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Timisoara",
+  "description": "Joining the global coderetreat in Timisoara. More details here: http://www.meetup.com/The-Timisoara-Agile-Software-Meetup-Group/events/38705402/?a=ea1.2_grp&rv=ea1.2.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/code-retreat-timisoara",
+  "spoken_language": "",
+  "moderators": [{ "name": "Vadim Comanescu" }],
+  "location": {
+    "country": "Romania",
+    "city": "Timișoara",
+    "coordinates": { "latitude": 45.75372, "longitude": 21.22571 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+02:00",
+    "end": "2011-12-03T23:59:00+02:00"
+  }
+}

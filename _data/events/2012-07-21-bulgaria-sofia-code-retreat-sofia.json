@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat @ Sofia",
+  "description": "Just a Code Retreat ;)",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-sofia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Stefan Kanev" }],
+  "location": {
+    "country": "Bulgaria",
+    "city": "Sofia",
+    "coordinates": { "latitude": 42.69751, "longitude": 23.32415 }
+  },
+  "date": {
+    "start": "2012-07-21T00:00:00+03:00",
+    "end": "2012-07-21T23:59:00+03:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Tokyo",
+  "description": "The first Coderetreat in Japan",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-tokyo",
+  "spoken_language": "",
+  "moderators": [{ "name": "Kiro HARADA" }],
+  "location": {
+    "country": "Japan",
+    "city": "Tokyo",
+    "coordinates": { "latitude": 35.6895, "longitude": 139.69171 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+09:00",
+    "end": "2011-12-03T23:59:00+09:00"
+  }
+}

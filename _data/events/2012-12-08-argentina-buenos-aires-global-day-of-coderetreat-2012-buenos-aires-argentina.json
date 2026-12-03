@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Buenos Aires / Argentina",
+  "description": "We are having a coderetreat on the Global Day of Coderetreat. More details coming soon.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-buenos-aires-argentina",
+  "spoken_language": "",
+  "moderators": [{ "name": "TBD" }],
+  "location": {
+    "country": "Argentina",
+    "city": "Buenos Aires",
+    "coordinates": { "latitude": -34.61315, "longitude": -58.37723 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00-03:00",
+    "end": "2012-12-08T23:59:00-03:00"
+  }
+}

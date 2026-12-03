@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Pamplona",
+  "description": "Podeis inscribiros ya en http://www.eventbis.com/code-retreat-pamplona",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-pamplona",
+  "spoken_language": "",
+  "moderators": [{ "name": "Joserra" }],
+  "location": {
+    "country": "Spain",
+    "city": "Pamplona",
+    "coordinates": { "latitude": 42.81687, "longitude": -1.64323 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

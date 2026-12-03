@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Salt Lake City, UT",
+  "description": "Coderetreat",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-salt-lake-city-ut",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Adsit" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Salt Lake City, UT",
+    "coordinates": { "latitude": 40.76078, "longitude": -111.89105 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00-07:00",
+    "end": "2011-12-03T18:00:00-07:00"
+  }
+}

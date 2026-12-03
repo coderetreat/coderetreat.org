@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat",
+  "description": "Ein Code-Retreat ist eine Ganztagsveranstaltung während der in 6 Sessions auf verschiedene Aspekte von Software-Entwicklungs-Skills eingegangen wird.\nDabei wird eine einfache Aufgabe (Game Of Life) i …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-1",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michael Hunger" }],
+  "location": {
+    "country": "Germany",
+    "city": "Dresden",
+    "coordinates": { "latitude": 51.05089, "longitude": 13.73832 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T19:00:00+01:00"
+  }
+}

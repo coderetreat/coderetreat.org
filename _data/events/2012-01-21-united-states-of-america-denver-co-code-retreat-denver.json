@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Denver",
+  "description": "http://denvercoderetreat.eventbrite.com/\n\nWant to start 2012 with a day practicing software craftsmanship, and discuss software craftmanship with a well known Agile development practitioner & author?\nThen you should be at this event!\n\nVenkat Subramaniam, author of Programming Scala: Tackle Multi-Core Complexity on the Java Virtual Machine and four other books will be at this code retreat, facilitated by Charley Baker and Cory Flanigan\n\nWhen? : On Saturday January 21, 2012\nWhere? : At Uncubed Co-working space in Denver, CO\nHow much? : It's free for the participants",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-denver",
+  "spoken_language": "",
+  "moderators": [{ "name": "Charley Baker & Cory Flanigan" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Denver, CO",
+    "coordinates": { "latitude": 39.73915, "longitude": -104.9847 }
+  },
+  "date": {
+    "start": "2012-01-21T00:00:00-07:00",
+    "end": "2012-01-21T23:59:00-07:00"
+  }
+}

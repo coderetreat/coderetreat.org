@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Pittsburgh, USA",
+  "description": "Pittsburgh, PA is participating in the Global Day of Coderetreat 2011!\n\nCoderetreat is a day-long, intensive practice event focused on the fundamentals of software development and design.The unique coderetreat format (which eliminates the pressure of 'getting things done' and focuses on practicing basic principles of good design) has proven to be a highly effective (and fun) means of skill improvement.On December 3rd, Coderetreats will be held at cities all over the world. To celebrate this significant event, we'll be participating in some global activities in addition to our normal Coderetreat activities.\nYou only need to bring a laptop with the development tools you require to write code using your chosen programming languages. A continental breakfast and lunch will be provided.\nCo-hosted and co-sponsored by:\n\nM*Modal and Vivisimo are located in the same building. See this Google Map for directions and Parking suggestions.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-pittsburgh-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jim Hurne" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Pittsburgh, PA",
+    "coordinates": { "latitude": 40.44062, "longitude": -79.99589 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00-05:00",
+    "end": "2011-12-03T18:00:00-05:00"
+  }
+}

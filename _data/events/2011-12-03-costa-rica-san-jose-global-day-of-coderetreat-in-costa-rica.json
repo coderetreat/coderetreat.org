@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Costa Rica",
+  "description": "Coderetreat is a day-long, intensive practice event, focusing on the fundamentals of software development and design. By providing developers the opportunity to take part in focused practice, away fr …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-costa-rica",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jeremy Tregunna" }],
+  "location": {
+    "country": "Costa Rica",
+    "city": "San José",
+    "coordinates": { "latitude": 9.93388, "longitude": -84.08489 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

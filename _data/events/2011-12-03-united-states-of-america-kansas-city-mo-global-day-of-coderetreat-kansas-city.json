@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat: Kansas City",
+  "description": "Sign up at:\nhttp://www.meetup.com/kcruby",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-kansas-city",
+  "spoken_language": "",
+  "moderators": [{ "name": "Wes Garrison" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Kansas City, MO",
+    "coordinates": { "latitude": 39.09973, "longitude": -94.57857 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

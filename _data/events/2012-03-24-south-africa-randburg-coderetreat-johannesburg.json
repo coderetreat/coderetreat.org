@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreat Johannesburg",
+  "description": "We will be having a classic CodeRetreat day in JHB. Go to the link for more info...\n\nhttp://coderetreatsouthafrica.eventbrite.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-johannesburg",
+  "spoken_language": "",
+  "moderators": [{ "name": "Mark Pearl and Kevin Tretheway" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Randburg",
+    "coordinates": { "latitude": -26.0941, "longitude": 28.00123 }
+  },
+  "date": {
+    "start": "2012-03-24T08:00:00+02:00",
+    "end": "2012-03-24T17:00:00+02:00"
+  }
+}

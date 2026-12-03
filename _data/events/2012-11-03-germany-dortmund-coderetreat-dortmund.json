@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Dortmund",
+  "description": "http://coderetreat-ruhr.eventbrite.de/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-dortmund",
+  "spoken_language": "",
+  "moderators": [{ "name": "Martin Klose" }],
+  "location": {
+    "country": "Germany",
+    "city": "Dortmund",
+    "coordinates": { "latitude": 51.51494, "longitude": 7.466 }
+  },
+  "date": {
+    "start": "2012-11-03T09:00:00+01:00",
+    "end": "2012-11-03T17:00:00+01:00"
+  }
+}

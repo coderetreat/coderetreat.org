@@ -1,0 +1,16 @@
+{
+  "title": "Milwaukee July Code Retreat",
+  "description": "Register using mke0712cr.eventbrite.com/.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/milwaukee-july-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michael Wheeler" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Milwaukee, WI",
+    "coordinates": { "latitude": 43.0389, "longitude": -87.90647 }
+  },
+  "date": {
+    "start": "2012-07-07T08:00:00-05:00",
+    "end": "2012-07-07T17:00:00-05:00"
+  }
+}

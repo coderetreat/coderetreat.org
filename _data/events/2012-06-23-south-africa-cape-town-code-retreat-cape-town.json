@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Cape Town",
+  "description": "4th quarterly retreat at Information Logistics, Cape Town, South Africa.\nRSVP at the meetup.\nDirections at our contact page.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-cape-town",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Campey" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Cape Town",
+    "coordinates": { "latitude": -33.92584, "longitude": 18.42322 }
+  },
+  "date": {
+    "start": "2012-06-23T08:00:00+02:00",
+    "end": "2012-06-23T16:00:00+02:00"
+  }
+}

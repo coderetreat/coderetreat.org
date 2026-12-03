@@ -1,0 +1,16 @@
+{
+  "title": "Philly Coderetreat",
+  "description": "Everyone is welcome to join us. RSVP here: http://phillycoderetreat.ticketleap.com/sept2012/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/philly-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Mike Nicholaides and Pam Selle" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Philadelphia, PA",
+    "coordinates": { "latitude": 39.95238, "longitude": -75.16362 }
+  },
+  "date": {
+    "start": "2012-09-15T10:00:00-04:00",
+    "end": "2012-09-15T17:00:00-04:00"
+  }
+}

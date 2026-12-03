@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Barcelona, Spain",
+  "description": "Global Day of Coderetreat in Barcelona, Spain.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-barcelona-spain",
+  "spoken_language": "",
+  "moderators": [{ "name": "Agile-Barcelona" }],
+  "location": {
+    "country": "Spain",
+    "city": "Barcelona",
+    "coordinates": { "latitude": 41.38879, "longitude": 2.15899 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

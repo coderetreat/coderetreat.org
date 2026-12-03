@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Aguascalientes",
+  "description": "Code Retreat es todo un dia de practica intensiva enfocada en las bases del diseño y desarrollo de software.\nEl formato único del evento (que elimina la presión de 'terminar a como de lugar' y se enf …",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-aguascalientes",
+  "spoken_language": "",
+  "moderators": [{ "name": "Crowd Interactive" }],
+  "location": {
+    "country": "Mexico",
+    "city": "Aguascalientes",
+    "coordinates": { "latitude": 21.88262, "longitude": -102.2843 }
+  },
+  "date": {
+    "start": "2012-07-07T09:00:00-05:00",
+    "end": "2012-07-07T18:00:00-05:00"
+  }
+}

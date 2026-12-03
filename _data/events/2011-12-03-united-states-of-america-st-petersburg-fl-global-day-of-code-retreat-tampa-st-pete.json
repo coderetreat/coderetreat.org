@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat - Tampa / St. Pete",
+  "description": "The Tampa/St. Pete, FL Code Retreat. Learn more (and RSVP) at http://tampacoderetreat.eventbrite.com",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/tampa-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Cory Foy" }],
+  "location": {
+    "country": "United States of America",
+    "city": "St. Petersburg, FL",
+    "coordinates": { "latitude": 27.77086, "longitude": -82.67927 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00-05:00",
+    "end": "2011-12-03T17:00:00-05:00"
+  }
+}

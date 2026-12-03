@@ -1,0 +1,16 @@
+{
+  "title": "Legacy Code Retreat Hamburg",
+  "description": "See Xing for details",
+  "url": "https://web.archive.org/http://coderetreat.org/events/legacy-code-retreat-hamburg",
+  "spoken_language": "",
+  "moderators": [{ "name": "Daniel Temme" }],
+  "location": {
+    "country": "Germany",
+    "city": "Hamburg",
+    "coordinates": { "latitude": 53.55073, "longitude": 9.99302 }
+  },
+  "date": {
+    "start": "2012-03-03T08:30:00+01:00",
+    "end": "2012-03-03T17:00:00+01:00"
+  }
+}

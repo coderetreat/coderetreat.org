@@ -1,0 +1,16 @@
+{
+  "title": "ANUG Coderetreat",
+  "description": "We'll be having the first Aarhus .NET User Group Coderetreat on March 24th.\n\nRSVP [danish]: https://www.facebook.com/events/313367358712145/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/anug-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Rasmus Kromann-Larsen" }],
+  "location": {
+    "country": "Denmark",
+    "city": "Aarhus",
+    "coordinates": { "latitude": 56.15674, "longitude": 10.21076 }
+  },
+  "date": {
+    "start": "2012-03-24T11:00:00+01:00",
+    "end": "2012-03-24T17:00:00+01:00"
+  }
+}

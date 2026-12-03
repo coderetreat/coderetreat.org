@@ -1,0 +1,16 @@
+{
+  "title": "Global Coderetreat Brisbane, Queensland, Australia",
+  "description": "Global coderetreat",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-coderetreat-brisbane-queensland-australia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Mark Ryall" }],
+  "location": {
+    "country": "Australia",
+    "city": "Brisbane",
+    "coordinates": { "latitude": -27.46794, "longitude": 153.02809 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00+10:00",
+    "end": "2011-12-03T18:00:00+10:00"
+  }
+}

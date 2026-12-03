@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Tel-Aviv II",
+  "description": "Code retreat is a day-long, intensive practice event, focusing on the fundamentals of software developement and design. By providing developers the opportunity to take a part in focused practice, away from the pressures of \"getting things done\", the code retreat format has proven itself to be a highly effective means of skill improvement. Practicing the basic principles of modular and object oriented design, developers can improve their ability to write code that minimizes the cost of change over time.\n\nCorey Haines is a Journeyman who went for an year of pair-programming tour. Corey is highly involved with the Software Craftsmanship movement and is a frequent speaker on various conferences on the matters of code quality, skills and professionalism.\n\nCorey has conducted many code retreats around the world :) and this is his first visit (surely not the last one:) ) to Israel.\n\nHere is the registration link.\n\nSchedule:\n\n08:10 - 09:00 Gathering\n09:00 - 12:00 Code Retreat\n12:00 - 13:00 Lunch\n13:00 - 17:00 Code Retreat\n\nSee you all there!",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-tel-aviv-ii",
+  "spoken_language": "",
+  "moderators": [{ "name": "Uri Lavi" }],
+  "location": {
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "coordinates": { "latitude": 32.08088, "longitude": 34.78057 }
+  },
+  "date": {
+    "start": "2012-01-26T09:00:00+02:00",
+    "end": "2012-01-26T17:00:00+02:00"
+  }
+}

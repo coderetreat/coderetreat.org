@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Boulder, CO",
+  "description": "Please RSVP at http://global-coderetreat-boulder.eventbrite.com/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-boulder-co",
+  "spoken_language": "",
+  "moderators": [{ "name": "Nick Howard" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Boulder, CO",
+    "coordinates": { "latitude": 40.01499, "longitude": -105.27055 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-07:00",
+    "end": "2011-12-03T23:59:00-07:00"
+  }
+}

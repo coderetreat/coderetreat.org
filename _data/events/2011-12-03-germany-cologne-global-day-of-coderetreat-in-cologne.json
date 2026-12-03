@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Cologne",
+  "description": "Ein Code Retreat ist eine ganztägige, intensive Veranstaltung, zum Üben von Entwicklung und Design von Software. 1 Tag. 6 Sessions. Game of Life. TDD. Paare.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-cologne",
+  "spoken_language": "",
+  "moderators": [{ "name": "Kurt Häusler" }],
+  "location": {
+    "country": "Germany",
+    "city": "Cologne",
+    "coordinates": { "latitude": 50.93333, "longitude": 6.95 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

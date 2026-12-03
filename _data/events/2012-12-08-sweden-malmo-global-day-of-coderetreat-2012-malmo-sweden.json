@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Malmö / Sweden",
+  "description": "Part of the Global Day of Code Retreat. It will be hosted at Foo Café.\nYou can sign up here.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-malm-sweden",
+  "spoken_language": "",
+  "moderators": [{ "name": "tretton37" }],
+  "location": {
+    "country": "Sweden",
+    "city": "Malmö",
+    "coordinates": { "latitude": 55.60587, "longitude": 13.00073 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00+01:00",
+    "end": "2012-12-08T23:59:00+01:00"
+  }
+}

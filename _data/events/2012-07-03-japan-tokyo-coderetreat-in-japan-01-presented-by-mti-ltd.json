@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat in Japan #01 presented by MTI Ltd.",
+  "description": "Sorry this event is not public.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-in-japan-01-presented-by-mti-ltd",
+  "spoken_language": "",
+  "moderators": [{ "name": "Takashi Takebayashi" }],
+  "location": {
+    "country": "Japan",
+    "city": "Tokyo",
+    "coordinates": { "latitude": 35.6895, "longitude": 139.69171 }
+  },
+  "date": {
+    "start": "2012-07-03T10:00:00+09:00",
+    "end": "2012-07-03T18:30:00+09:00"
+  }
+}

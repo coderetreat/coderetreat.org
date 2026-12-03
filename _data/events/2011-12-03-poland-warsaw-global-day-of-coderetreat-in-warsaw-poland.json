@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Warsaw, Poland",
+  "description": "Do you want to participate in Global Code Retreat in Warsaw? There is one!\nhttp://coderetreat-warsaw.heroku.com/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-warsaw-poland",
+  "spoken_language": "",
+  "moderators": [{ "name": "Aleksander Dąbrowski" }],
+  "location": {
+    "country": "Poland",
+    "city": "Warsaw",
+    "coordinates": { "latitude": 52.22977, "longitude": 21.01178 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

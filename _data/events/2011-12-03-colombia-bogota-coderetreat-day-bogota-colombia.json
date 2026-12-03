@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Day Bogotá - Colombia",
+  "description": "Coderetreat Day en Bogotá, estan todos invitados, cupos limitados",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-day-bogot-colombia",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Roncancio" }],
+  "location": {
+    "country": "Colombia",
+    "city": "Bogotá",
+    "coordinates": { "latitude": 4.60971, "longitude": -74.08175 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-05:00",
+    "end": "2011-12-03T23:59:00-05:00"
+  }
+}

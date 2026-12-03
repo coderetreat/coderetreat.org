@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Sheffield, UK",
+  "description": "You can get more information and you can sign up at: http://gdcr2012sheffield.eventbrite.co.uk/\nCheck out our poster too: http://bit.ly/code_shef_poster\nLooking forward in meeting you :)",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-sheffield-uk-1",
+  "spoken_language": "",
+  "moderators": [{ "name": "Eve Barabas and Harriet Holman" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Sheffield",
+    "coordinates": { "latitude": 53.38297, "longitude": -1.4659 }
+  },
+  "date": {
+    "start": "2012-12-08T10:00:00+00:00",
+    "end": "2012-12-08T17:00:00+00:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Munich, Germany",
+  "description": "The first Coderetreat in Munich. More infos here: http://coderetreat-munich.de/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-munich-germany",
+  "spoken_language": "",
+  "moderators": [{ "name": "Sebastian Benz" }],
+  "location": {
+    "country": "Germany",
+    "city": "Munich",
+    "coordinates": { "latitude": 48.13743, "longitude": 11.57549 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

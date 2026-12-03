@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Vilnius, Lithuania",
+  "description": "See coderetreat.org",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-vilnius-lithuania",
+  "spoken_language": "",
+  "moderators": [{ "name": "Osvaldas Grigas" }],
+  "location": {
+    "country": "Lithuania",
+    "city": "Vilnius",
+    "coordinates": { "latitude": 54.68916, "longitude": 25.2798 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00+02:00",
+    "end": "2011-12-03T18:00:00+02:00"
+  }
+}

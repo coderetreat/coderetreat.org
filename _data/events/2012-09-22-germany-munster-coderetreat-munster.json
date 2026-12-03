@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Münster",
+  "description": "This going to be the first coderetreat in Münster.\nPlease register using the registration form.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-m-nster",
+  "spoken_language": "",
+  "moderators": [{ "name": "Andreas Simon and Jan Ernsting" }],
+  "location": {
+    "country": "Germany",
+    "city": "Münster",
+    "coordinates": { "latitude": 51.96236, "longitude": 7.62571 }
+  },
+  "date": {
+    "start": "2012-09-22T09:00:00+02:00",
+    "end": "2012-09-22T17:30:00+02:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Tampa Code Retreat",
+  "description": "Come join Tampa/St. Pete coders for a great day of Code Retreat sponsored by 8th Light!",
+  "url": "https://web.archive.org/http://coderetreat.org/events/tampa-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Cory Foy" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Tampa, FL",
+    "coordinates": { "latitude": 27.94752, "longitude": -82.45843 }
+  },
+  "date": {
+    "start": "2012-09-22T08:00:00-04:00",
+    "end": "2012-09-22T16:00:00-04:00"
+  }
+}

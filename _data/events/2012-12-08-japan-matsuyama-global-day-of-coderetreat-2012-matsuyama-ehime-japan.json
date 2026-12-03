@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Matsuyama, Ehime / Japan",
+  "description": "Hello there,\nThis is the first time having coderetreat event.\nI'm hosting the GDCR12 for the first time in Matsuyama Ehime Japan.\nIt's so excited.\nWe are happy to join the Global Day of Coderetreat 2012.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-matsuyama-ehime-japan",
+  "spoken_language": "",
+  "moderators": [{ "name": "kazuaki ueda" }],
+  "location": {
+    "country": "Japan",
+    "city": "Matsuyama",
+    "coordinates": { "latitude": 33.83916, "longitude": 132.76574 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00+09:00",
+    "end": "2012-12-08T17:00:00+09:00"
+  }
+}

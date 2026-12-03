@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Budapest, day #4",
+  "description": "General coderetreat in Budapest. You can RSVP on Facebook: https://www.facebook.com/events/409900562406420/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-budapest-day-4",
+  "spoken_language": "",
+  "moderators": [{ "name": "Rafael Devill" }],
+  "location": {
+    "country": "Hungary",
+    "city": "Budapest",
+    "coordinates": { "latitude": 47.49835, "longitude": 19.04045 }
+  },
+  "date": {
+    "start": "2012-09-29T09:30:00+02:00",
+    "end": "2012-09-29T18:00:00+02:00"
+  }
+}

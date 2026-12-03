@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Minneapolis",
+  "description": "Yay! A coderetreat in Minneapolis at Code42 Software!\n\nFor more information and registration, head on over to eventbrite:\n\nhttp://coderetreat-mn-2012.eventbrite.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-minneapolis",
+  "spoken_language": "",
+  "moderators": [{ "name": "corey haines" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Minneapolis, MN",
+    "coordinates": { "latitude": 44.97997, "longitude": -93.26384 }
+  },
+  "date": {
+    "start": "2012-05-19T08:30:00-05:00",
+    "end": "2012-05-19T17:30:00-05:00"
+  }
+}

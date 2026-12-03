@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Vienna / Austria",
+  "description": "Registration under: http://gdcr12-vienna.eventbrite.com\nWe are happy to join the Global Day of Coderetreat again from Vienna.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-1",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michael Mike Leber" }],
+  "location": {
+    "country": "Austria",
+    "city": "Vienna",
+    "coordinates": { "latitude": 48.20849, "longitude": 16.37208 }
+  },
+  "date": {
+    "start": "2012-12-08T08:15:00+01:00",
+    "end": "2012-12-08T17:00:00+01:00"
+  }
+}

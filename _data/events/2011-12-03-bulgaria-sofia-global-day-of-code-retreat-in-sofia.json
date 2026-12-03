@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Sofia",
+  "description": "The signup page is http://software-society.com/coderetreat/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-sofia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Stefan Kanev" }],
+  "location": {
+    "country": "Bulgaria",
+    "city": "Sofia",
+    "coordinates": { "latitude": 42.69751, "longitude": 23.32415 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+02:00",
+    "end": "2011-12-03T17:00:00+02:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "SoCal GDCR",
+  "description": "Southern California joins the Global Day of Code Retreat",
+  "url": "https://web.archive.org/http://coderetreat.org/events/socal-gdcr",
+  "spoken_language": "",
+  "moderators": [{ "name": "Paul Moore" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Irvine, CA",
+    "coordinates": { "latitude": 33.66946, "longitude": -117.82311 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-08:00",
+    "end": "2012-12-08T17:00:00-08:00"
+  }
+}

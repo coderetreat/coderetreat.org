@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat 2011 - Durban, South Africa",
+  "description": "Global Day of Coderetreat is a world-wide event celebrating passion and software craftsmanship. We will spend the day practicing the craft of software development using the coderetreat format.\nCoderetreat is a day-long, intensive practice event, focusing on the fundamentals of software development and design. By providing developers the opportunity to take part in focused practice, away from the pressures of ‘getting things done’, the coderetreat format has proven itself to be a highly effective means of skill improvement. Practicing the basic principles of modular and object-oriented design, developers can improve their ability to write code that minimizes the cost of change over time.\nThis is a language-agnostic event. Each session, the pair chooses what language they want to work in. So, no matter what your language of choice, you are welcome. We practice the fundamentals: TDD and the 4 rules of simple design ; these are applicable regardless of language.\n\nThe idea of day long practice sessions for programmers was formalized by Corey Haines.\nRead more on his blog about How does Code Retreat work?\n\nDetails:\n\nWe start at 9am with a Skype call to Kent Beck for a few minutes so please come a little earlier at 8:45am.\nWe will finish around 5pm\nBring your own laptop*\nOur sponsors provide coffee and snacks + lunch!\nYou should know theory of TDD, Clean Code, refactoring and be ready to practice.\n\n* Laptop should be ready for development, with everything You need installed (IDE, unit testing framework). Consider bringing external keyboard.\nWe practice, by working on Game of Life problem. Our goal is not to implement a complete solution for this game, but rather to focus on some aspect of our craft (simple names, removing duplication etc).\nHashtag: #gdcr11\nTwitter: @coderetreat",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-durban-south-africa",
+  "spoken_language": "",
+  "moderators": [{ "name": "CN=Carlo:http://coderetreat.org/profile/Carlo" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Durban",
+    "coordinates": { "latitude": -29.8579, "longitude": 31.0292 }
+  },
+  "date": {
+    "start": "2011-12-03T08:45:00+02:00",
+    "end": "2011-12-03T17:00:00+02:00"
+  }
+}

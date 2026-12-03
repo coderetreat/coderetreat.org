@@ -1,0 +1,16 @@
+{
+  "title": "Testautomation Coderetreat Munich, Germany 08/2012",
+  "description": "A Testautomation Coderetreat is a Coderetreat format for testautomation experts and software developers. Participants will work in six session 45 minutes each on automating acceptance tests for an already existing software system. We will use different approaches to automate tests for a web application.\nThe programming language, the test framework, and maybe even the test driver will be decided upon by the different pairs in each session.\nWhy should I attend?\n\nYou will get to know how web applications can be tested with an automation framework\nYou will strengthen your techniques around test automation code\nYou will exchange your thoughts with other test automation developers.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/testautomation-coderetreat-munich-germany-08-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Markus Gärtner" }],
+  "location": {
+    "country": "Germany",
+    "city": "Munich",
+    "coordinates": { "latitude": 48.13743, "longitude": 11.57549 }
+  },
+  "date": {
+    "start": "2012-08-11T09:00:00+02:00",
+    "end": "2012-08-11T17:30:00+02:00"
+  }
+}

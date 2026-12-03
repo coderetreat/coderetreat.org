@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat - Nashville, TN, USA",
+  "description": "Nashvillians should come out to participate in Nashville's very own Code Retreat, in solidarity with the Global Day of Code Retreat!\n\nProbably going to be limited to the first 20 signups, just FYI.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-nashville-tn-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Rick Bradley" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Nashville, TN",
+    "coordinates": { "latitude": 36.16589, "longitude": -86.78444 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-06:00",
+    "end": "2011-12-03T23:59:00-06:00"
+  }
+}

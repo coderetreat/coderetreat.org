@@ -1,0 +1,16 @@
+{
+  "title": "Scrum Gathering Shanghai's Code Retreat Event",
+  "description": "In this year's Scrum Gathering Shanghai event (on Jun 7, 8 and 9), we will host a code retreat session in the last day (Jun 9) of this agile conference. I will update more information later.\nYou can also see some information about this conference at http://scrumgathering.cn/.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/scrum-gathering-shanghai-s-code-retreat-event",
+  "spoken_language": "",
+  "moderators": [{ "name": "Joseph Yao, Jackson Zhang, Steven Mak" }],
+  "location": {
+    "country": "China",
+    "city": "Shanghai",
+    "coordinates": { "latitude": 31.22222, "longitude": 121.45806 }
+  },
+  "date": {
+    "start": "2012-06-09T09:00:00+08:00",
+    "end": "2012-06-09T15:00:00+08:00"
+  }
+}

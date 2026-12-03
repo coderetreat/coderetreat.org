@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Bielefeld, Germany",
+  "description": "Global Day of Coderetreat in Bielefeld\nregistration is open http://coderetreat-bielefeld.de",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-bielefeld-germany",
+  "spoken_language": "",
+  "moderators": [{ "name": "Martin Klose" }],
+  "location": {
+    "country": "Germany",
+    "city": "Bielefeld",
+    "coordinates": { "latitude": 52.03333, "longitude": 8.53333 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

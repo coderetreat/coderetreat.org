@@ -1,0 +1,16 @@
+{
+  "title": "Legacy Code Retreat - Vilnius 2012",
+  "description": "A free-of-charge whole-day workshop for developers based on the well-known Code Retreat format, only this time with an additional twist - we'll be working on someone's already written code. More about LCR here: http://whatis.legacycoderetreat.com/\nParticipants will get their hands dirty in some old, messy, organically grown, hard to understand implementation of a game in the chosen programming language. The task is: using tests and best practices, raise the quality of code step by step without breaking existing behavior. The legacy code has versions in Java, C#, Python, Ruby, C++, JavaScript and other languages - see https://github.com/jbrains/trivia\nParticipants will need to have laptop computers with prepared development environments. Number of seats are limited. If you want to register or have questions, please send an email to Osvaldas at o.grigas@gmail.com - you should also indicate your programming language of choice + what other languages you know (it may be necessary as we'll work in pairs).",
+  "url": "https://web.archive.org/http://coderetreat.org/events/legacy-code-retreat-vilnius-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Osvaldas Grigas" }],
+  "location": {
+    "country": "Lithuania",
+    "city": "Vilnius",
+    "coordinates": { "latitude": 54.68916, "longitude": 25.2798 }
+  },
+  "date": {
+    "start": "2012-08-25T09:00:00+03:00",
+    "end": "2012-08-25T16:00:00+03:00"
+  }
+}

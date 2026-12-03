@@ -1,0 +1,16 @@
+{
+  "title": "Codretreat in Milano",
+  "description": "Global Day of Coderetreat in Milano.\nFully booked. Can add to wait list via http://milanocoderetreat11.eventbrite.com/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/codretreat-in-milano",
+  "spoken_language": "",
+  "moderators": [{ "name": "Antonio Lucca" }],
+  "location": {
+    "country": "Italy",
+    "city": "Milan",
+    "coordinates": { "latitude": 45.46427, "longitude": 9.18951 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T17:30:00+01:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Chicago",
+  "description": "The Globay Day of Code Retreat in Chicago is being hosted by 8th Light.  Sign Up Here: http://gathers.us/events/global-day-of-code-retreat-at-chicago",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-chicago",
+  "spoken_language": "",
+  "moderators": [{ "name": "8th Light" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Chicago, IL",
+    "coordinates": { "latitude": 41.85003, "longitude": -87.65005 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

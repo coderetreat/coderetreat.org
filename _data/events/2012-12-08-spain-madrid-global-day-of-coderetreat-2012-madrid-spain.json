@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Madrid / Spain",
+  "description": "Madrid joins the Global Day of Code Retreat. Visit our blog at http://madridcoderetreat.wordpress.com/ and see what is going on. See you there!",
+  "url": "https://web.archive.org/http://coderetreat.org/events/madrid-global-day-of-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Madrid Code Retreat" }],
+  "location": {
+    "country": "Spain",
+    "city": "Madrid",
+    "coordinates": { "latitude": 40.4165, "longitude": -3.70256 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+01:00",
+    "end": "2012-12-08T19:00:00+01:00"
+  }
+}

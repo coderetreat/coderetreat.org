@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat - Fox Valley",
+  "description": "This is the first (of I hope many) code retreats that will take place in Northeast Wisconsin. We are limiting this first event to 20 attendees.\nPlease use http://www.eventbrite.com/event/3171234247 to register for the event.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-fox-valley",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michael Wheeler & Sean Severson" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Appleton, WI",
+    "coordinates": { "latitude": 44.26193, "longitude": -88.41538 }
+  },
+  "date": {
+    "start": "2012-05-05T08:00:00-05:00",
+    "end": "2012-05-05T17:00:00-05:00"
+  }
+}

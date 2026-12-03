@@ -1,0 +1,16 @@
+{
+  "title": "Testautomation Coderetreat Bielefeld 25th of Aug 2012",
+  "description": "please register via : http://testauto-coderetreat-bielefeld.eventbrite.com",
+  "url": "https://web.archive.org/http://coderetreat.org/events/testautomation-coderetreat-bielefeld-25th-of-aug-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Martin Klose" }],
+  "location": {
+    "country": "Germany",
+    "city": "Bielefeld",
+    "coordinates": { "latitude": 52.03333, "longitude": 8.53333 }
+  },
+  "date": {
+    "start": "2012-08-25T09:00:00+02:00",
+    "end": "2012-08-25T17:30:00+02:00"
+  }
+}

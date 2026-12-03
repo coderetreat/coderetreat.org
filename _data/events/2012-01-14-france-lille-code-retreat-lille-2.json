@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Lille #2",
+  "description": "Les inscriptions sont gérées sur cette page.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-lille-2",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jérémie HATTAT et Adrian BOLBOACA" }],
+  "location": {
+    "country": "France",
+    "city": "Lille",
+    "coordinates": { "latitude": 50.63391, "longitude": 3.05512 }
+  },
+  "date": {
+    "start": "2012-01-14T08:30:00+01:00",
+    "end": "2012-01-14T19:00:00+01:00"
+  }
+}

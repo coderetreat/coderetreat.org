@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Skopje / Macedonia",
+  "description": "* Капацитет на Хаклаб просториј��та е 14 луѓе.\nПо втор пат во Хаклаб КИКА, на 8ми Декември 2012 ќе организираме \\\"Global Day of Coderetreat\\\". Минатата година дел од настанов беа 94 градови од цел свет, а за оваа година стремежот е вкупно 200 град��ви да се приклучат.\nCoderetreat е еднодвенен настан на кој интензивно вежбаме ОО ��изајн на софтвер (1). За време на Coderetreat програмираме во парови (2) како одличен начин за размена на знаење. Пишуваме код така што прво ќе напишеме тест за истиот (3) и ги применуваме основни прави��а на едноставен дизајн (4).\nФорматот на настанот е:\n- решаваме Conway's Game of Life проблемот (5) - пишуваме најдобриот код во ��есија од 45 мин - бришеме кодот - 10 минути ретроспектива - 5 минути пауза - промена на парови - нова сесија\nСпонзори на настанот се Siyelo, Ever-Near и Novp. За сите уч��сници ќе има ручек, пијалоци и маици с�� принт од настанот. Дополнително, ќе има и неколку награди од глобалните спонзори како електронски книги, лиценци и слично, но за тоа повеќе на самиот на��тан.\n(1) http://vimeo.com/18955165 (2) http://en.wikipedia.org/wiki/Pair_programming (3) http://en.wikipedia.org/wiki/Test-driven_development (4) http://c2.com/cgi/wiki?XpSimplicityRules (5) http://en.wikipedia.org/wiki/Conway%27s_Game_of_Life\n\nСпонзори:\nhttp://siyelo.com/\n\nhttp://ever-near.com/\n\nhttp://www.novp.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-skopje-macedonia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Dalibor Nasevic" }],
+  "location": {
+    "country": "Macedonia",
+    "city": "Skopje",
+    "coordinates": { "latitude": 41.99646, "longitude": 21.43141 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+01:00",
+    "end": "2012-12-08T17:00:00+01:00"
+  }
+}

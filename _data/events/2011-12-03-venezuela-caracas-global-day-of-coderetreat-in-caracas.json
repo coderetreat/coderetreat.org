@@ -1,0 +1,16 @@
+{
+  "title": "Global day of coderetreat in Caracas",
+  "description": "Details TBA as the date approaches",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-caracas",
+  "spoken_language": "",
+  "moderators": [{ "name": "Nakort Valles" }],
+  "location": {
+    "country": "Venezuela",
+    "city": "Caracas",
+    "coordinates": { "latitude": 10.48801, "longitude": -66.87919 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-04:30",
+    "end": "2011-12-03T23:59:00-04:30"
+  }
+}

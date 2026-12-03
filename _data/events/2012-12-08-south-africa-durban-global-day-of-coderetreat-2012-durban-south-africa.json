@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Durban / South Africa",
+  "description": "Registration is open!   Dev2 will be hosting the CodeRetreat for Durban on this Global Day of CodeRetreat.   On 8th December 2012, developers in cities all over the world will be participating in a CodeRetreat.    While the event is sponsored and free, to book your spot we require a R100 deposit per registration. This will be refunded on your arrival at the CodeRetreat. Banking details will be emailed to you once you've registered.\nSpace is limited so register now and be part of something big!\n\nQuestions? events@dev2.co.za\nAll updates will be on Facebook and Twitter",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-durban-south-africa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Dev2" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Durban",
+    "coordinates": { "latitude": -29.8579, "longitude": 31.0292 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00+02:00",
+    "end": "2012-12-08T17:00:00+02:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Dallas, TX USA",
+  "description": "This CodeRetreat is a language agnostic day of focus on coding techniques, practice, and principles in a format that has been picking some momentum over the last year or two.\n\nRSVP here: http://plancast.com/p/8qcv\n\nIt will be hosted at the Dallas Thoughtworks offices. Lunch and Snacks/Soda will be provided.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-in-dallas-tx-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Mark McSpadden" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Addison, TX",
+    "coordinates": { "latitude": 32.96179, "longitude": -96.82917 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Fort Collins, CO",
+  "description": "Please RSVP at http://fortcollinsgdcr11.eventbrite.com/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-fort-collins-co",
+  "spoken_language": "",
+  "moderators": [{ "name": "Bill Tucker" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Fort Collins, CO",
+    "coordinates": { "latitude": 40.58526, "longitude": -105.08442 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-07:00",
+    "end": "2011-12-03T23:59:00-07:00"
+  }
+}

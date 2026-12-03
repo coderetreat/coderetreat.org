@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Pune",
+  "description": "CodeRetreat",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-pune",
+  "spoken_language": "",
+  "moderators": [{ "name": "Niranjan Paranjape" }],
+  "location": {
+    "country": "India",
+    "city": "Pune",
+    "coordinates": { "latitude": 18.51957, "longitude": 73.85535 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+05:30",
+    "end": "2011-12-03T23:59:00+05:30"
+  }
+}

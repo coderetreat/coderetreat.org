@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat - Colorado Springs",
+  "description": "Global Day of Coderetreat - Colorado Springs",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-colorado-springs",
+  "spoken_language": "",
+  "moderators": [{ "name": "Solomon White / Craig Anderson / Blake Hilstrom" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Colorado Springs, CO",
+    "coordinates": { "latitude": 38.83388, "longitude": -104.82136 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00-07:00",
+    "end": "2011-12-03T18:00:00-07:00"
+  }
+}

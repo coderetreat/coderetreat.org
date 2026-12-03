@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Boulder March 2012",
+  "description": "Code Retreat in Boulder at the Trada Codespace, facilitated by Cory Flanigan and Ben Atkin",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-boulder-march-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Ryan Angilly" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Boulder, CO",
+    "coordinates": { "latitude": 40.01499, "longitude": -105.27055 }
+  },
+  "date": {
+    "start": "2012-03-31T08:30:00-06:00",
+    "end": "2012-03-31T18:00:00-06:00"
+  }
+}

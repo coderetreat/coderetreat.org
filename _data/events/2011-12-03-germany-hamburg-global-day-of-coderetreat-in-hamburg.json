@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Hamburg",
+  "description": "Global Day of Code Retreat in Hamburg",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-in-hamburg",
+  "spoken_language": "",
+  "moderators": [{ "name": "Manuel Küblböck" }],
+  "location": {
+    "country": "Germany",
+    "city": "Hamburg",
+    "coordinates": { "latitude": 53.55073, "longitude": 9.99302 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00+01:00",
+    "end": "2011-12-03T17:00:00+01:00"
+  }
+}

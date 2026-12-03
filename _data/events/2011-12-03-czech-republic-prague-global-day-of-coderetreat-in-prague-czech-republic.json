@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Prague, Czech Republic",
+  "description": "",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-prague-czech-republic",
+  "spoken_language": "",
+  "moderators": [{ "name": "Marian Schubert" }],
+  "location": {
+    "country": "Czech Republic",
+    "city": "Prague",
+    "coordinates": { "latitude": 50.08804, "longitude": 14.42076 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

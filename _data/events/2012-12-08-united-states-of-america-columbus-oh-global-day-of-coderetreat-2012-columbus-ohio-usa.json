@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Columbus, Ohio / USA",
+  "description": "We're doing it again! Plans are still in flux, but we're planning to have it in Pillar's new (yet-unopened) studio space in downtown C-bus.\nPlease RSVP at gathers.us (not here on the coderetreat site)\nhttp://gathers.us/events/global-day-of-coderetreat-2012-columbus-ohio-usa",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-columbus-ohio",
+  "spoken_language": "",
+  "moderators": [{ "name": "Justin Searls" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Columbus, OH",
+    "coordinates": { "latitude": 39.96118, "longitude": -82.99879 }
+  },
+  "date": {
+    "start": "2012-12-08T08:00:00-05:00",
+    "end": "2012-12-08T17:00:00-05:00"
+  }
+}

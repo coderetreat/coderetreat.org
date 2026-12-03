@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat - Bordeaux, France",
+  "description": "Coderetreat organized by Okiwi, as part of the global day of coderetreat.\n\nThanks to our local sponsor, Arpinum",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-bordeaux-france",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jean-Baptiste Dusseaut" }],
+  "location": {
+    "country": "France",
+    "city": "Bordeaux",
+    "coordinates": { "latitude": 44.84124, "longitude": -0.58046 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

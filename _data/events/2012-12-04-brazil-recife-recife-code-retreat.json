@@ -1,0 +1,16 @@
+{
+  "title": "Recife Code Retreat",
+  "description": "Code Retreat – Recife\nEstamos felizes de anunciar que estamos participando do \\\"Global Day of Code Retreat\\\". Este ano estaremos patrocinando e organizando o evento no escritório da Thoughtworks.\n\nRSVP aqui: http://eventick.com.br/recife_code_retreat.\nNo último ano tivemos 94 cidades (mais de 1800 desenvolvedores) ao redor do mundo participando, o que significa, hospedando \\\"Code Retreat's\\\" no mesmo dia. Este ano esperamos por volta de 200 cidades e mais de 3000 desenvolvedores. Isto é uma oportunidade fantástica para, não só aprender e compartilhar idéias, mas também ser parte da história do desenvolvimento de software.\nSe você nunca ouviu falar de Code Retreat, continue lendo.\nO que é um Code Retreat?\nCode Retreat é um evento prático intensivo durante todo um dia, focado nos fundamentos de projeto e desenvolvimento de software. Ao dar oportunidade aos desenvolvedores de ser parte de uma prática focada, sem a pressão para \\\"terminar tudo\\\", o formato do Code Retreat se provou uma forma de aprendizado bastante efetiva. Praticando os princípios básicos de projetos modulares e orientados a objetos, desenvolvedores podem melhorar suas habilidades de escrever código que minimiza o custo de uma mudança futura.\nComo funciona?\nO Dia do Code Retreat consiste de 5-6 sessões, cada uma sendo construída em cima da sessão anterior. A manhã foca em se tornar confortável com o domínio do problema, quebrando antigos hábitos. A tarde força os pares a irem além de suas habilidades e entendimentos de abstrações, projetos modulares e TDD.\nO Code Retreat tem um formato estabelecido, baseado em tempos rígidos para práticas focadas.\n\nProblema: Conway's Game of Life\nDuração de Cada Sessão: 45 minutos\nDuração total: 8.30am a 5 ou 6pm\nLinguagem: qualquer uma que o par estiver confortável em utilizar\nProgramação em par é um requisito, uma vez que a transferência de conhecimento contida nesta atividade é essencial para a prática\nPreferência pelo uso de desenvolvimento orientado a testes (TDD)\nApós cada sessão, os pares devem ser trocados\nApós cada sessão, o código deve ser deletado. Não colocado em uma branch, não jogado no \\\"stash\\\", apenas deletado sem deixar rastros\n\nDivisão do Tempo\nAbaixo uma descriç��o por alto do dia:\n\n9:30am - 9:45am : chegada, café da manhã\n9:45am - 10am : recepção, apresentações e discussões sobre o problema proposto\n10 - 10:45am : Sessão #1\n10:45 - 11am : retrospectiva, pausa\n11 - 11:45am : Sessão #2\n11:45 - 12pm : retrospectiva, pausa\n12 - 1:30pm : almoço, networking\n1:30 - 2:15pm : Sessão #3\n2:15 - 2:30pm : retrospectiva, pausa\n2 :30 - 3:15pm : Sessão #4\n3:15 - 3:30pm : retrospectiva, pausa\n3:30 - 4:15pm : Sessão #5\n4:15 - 4:30pm : retrospectiva, pausa\n4:30 - 5pm : Fechamento do ciclo",
+  "url": "https://web.archive.org/http://coderetreat.org/events/recife-code-retreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Andrew Clarke" }],
+  "location": {
+    "country": "Brazil",
+    "city": "Recife",
+    "coordinates": { "latitude": -8.05389, "longitude": -34.88111 }
+  },
+  "date": {
+    "start": "2012-12-04T18:00:00-03:00",
+    "end": "2012-12-04T19:00:00-03:00"
+  }
+}

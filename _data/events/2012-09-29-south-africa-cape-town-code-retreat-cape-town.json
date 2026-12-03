@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Cape Town",
+  "description": "Fifth quarterly code retreat hosted by Information Logisitics. (check out the previous one)\nPractice perfect coding, throw away your code every 45 minutes.\nFocus on Pairing, TDD, simple design while solving a small bit of Conway's game of life.\nCheck out coderetreat.com for more details on the format.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-cape-town-1",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Campey" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Cape Town",
+    "coordinates": { "latitude": -33.92584, "longitude": 18.42322 }
+  },
+  "date": {
+    "start": "2012-09-29T08:00:00+02:00",
+    "end": "2012-09-29T17:00:00+02:00"
+  }
+}

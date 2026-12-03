@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Ann Arbor, MI / USA",
+  "description": "Global Day of CodeRetreat - Ann Arbor, Michigan - Details to come...",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-michigan-1",
+  "spoken_language": "",
+  "moderators": [{ "name": "Daniel Davis" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Ann Arbor, MI",
+    "coordinates": { "latitude": 42.27756, "longitude": -83.74088 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-05:00",
+    "end": "2012-12-08T17:30:00-05:00"
+  }
+}

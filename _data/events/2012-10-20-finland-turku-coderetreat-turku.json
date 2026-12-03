@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Turku",
+  "description": "We are having the first coderetreat in Turku.\nIt is facilitated by Adrian Bolboaca and Erik Talboom.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-turku",
+  "spoken_language": "",
+  "moderators": [{ "name": "Aki Salmi" }],
+  "location": {
+    "country": "Finland",
+    "city": "Turku",
+    "coordinates": { "latitude": 60.45148, "longitude": 22.26869 }
+  },
+  "date": {
+    "start": "2012-10-20T08:30:00+03:00",
+    "end": "2012-10-20T18:00:00+03:00"
+  }
+}

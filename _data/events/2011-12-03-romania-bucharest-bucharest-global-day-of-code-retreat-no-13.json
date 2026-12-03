@@ -1,0 +1,16 @@
+{
+  "title": "Bucharest Global Day of Code Retreat (no. 13)",
+  "description": "Bucharest is joining the Global Day of Code Retreat.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/bucharest-global-day-of-code-retreat-no-13",
+  "spoken_language": "",
+  "moderators": [{ "name": "alexboly" }],
+  "location": {
+    "country": "Romania",
+    "city": "Bucharest",
+    "coordinates": { "latitude": 44.43225, "longitude": 26.10626 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+02:00",
+    "end": "2011-12-03T19:00:00+02:00"
+  }
+}

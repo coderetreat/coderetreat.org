@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Bilbao",
+  "description": "Global Day of Coderetreat en Bilbao. El evento se celebrará en Eutokia ( http://eutokia.org/es/contacto.html ) y estará facilitado por @jorgeuriarte",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-bilbao",
+  "spoken_language": "",
+  "moderators": [{ "name": "Vicenç García Altés" }],
+  "location": {
+    "country": "Spain",
+    "city": "Bilbao",
+    "coordinates": { "latitude": 43.26271, "longitude": -2.92528 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

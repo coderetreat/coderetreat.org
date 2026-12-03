@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Boulder, CO / USA",
+  "description": "Global Day of Code Retreat is a world-wide event celebrating passion and software craftsmanship. Last year, over 1800 software developers in 94 cities around the world spent the day practicing the craft of software development using the coderetreat format.\nWhat is a Code Retreat?\nBoulder will participate in this event alongside our international colleagues.This is a language-agnostic event. Each session, the pair chooses what language they want to work in. So, regardless of your language of choice, you are welcome. We practice the fundamentals: TDD and the 4 rules of simple design; these are applicable regardless of language.\nPlease read this blog post for more information:��About Coderetreat.\nWhen?\nThe Boulder Code Retreat will begin promptly at 8:30. Be sure to get here on time so that we can organize pairs and offer instructions.\nWhere?\nWe're holding the event at Scrib, a coworking space in downtown Boulder. Scrib is located at 2060 Broadway, in the basement of the Siena Square building. You know where the Unseen Bean is, between Spruce and Pearl? It's there. We'll have a bright orange sign leading you along.\nWhy the $5 fee?\nWe want to see you there! When you come to the retreat, you'll get your five back.\nIf you have any questions, send a message to Shannon at sglenmccoy@gmail.com or @mccoysg.\nLook forward to seeing you there.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-boulder-co-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Shannon McCoy" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Boulder, CO",
+    "coordinates": { "latitude": 40.01499, "longitude": -105.27055 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-07:00",
+    "end": "2012-12-08T18:00:00-07:00"
+  }
+}

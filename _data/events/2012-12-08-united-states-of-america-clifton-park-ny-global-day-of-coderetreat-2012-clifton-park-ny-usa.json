@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Clifton Park, NY / USA",
+  "description": "Join us in celebration of the Global Day of Coderetreat!\nWhat is Coderetreat?\nCoderetreat is a day-long, intensive practice event focused on the fundamentals of software development and design.The unique Coderetreat format (which eliminates the pressure of 'getting things done' and focuses on practicing basic principles of good design) has proven to be a highly effective (and fun) means of skill improvement.\nRegistration is now open!\nYou only need to bring a laptop with the development tools you require to write code using your programming language(s) of choice. Coffee and lunch will be provided. Check out��coderetreat.org for further details on what to expect.\nAbout the Global Day of Coderetreat\nFor 32 hours on December 8th, Coderetreats will be held all over the world as part of the Global Day of Coderetreat. The Global Day of Coderetreat helps to raise awareness of Coderetreat and brings people together from all over the world. Most importantly, the Global Day of Coderetreat helps to support global efforts to find, encourage, and educate the next generation of software developers (through the Coderetreat Community Contribution Fund).\nLast year, 94 cities participated. This year, we anticipate approximately 200 cities will participate with about 3,000 developers worldwide!\nEvent sponsored and hosted by",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-clifton-park-ny-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "CommerceHub" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Clifton Park, NY",
+    "coordinates": { "latitude": 42.86563, "longitude": -73.77095 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-05:00",
+    "end": "2012-12-08T17:00:00-05:00"
+  }
+}

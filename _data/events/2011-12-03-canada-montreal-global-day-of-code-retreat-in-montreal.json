@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Montreal",
+  "description": "Code retreat in Montreal",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-montreal",
+  "spoken_language": "",
+  "moderators": [{ "name": "Mathieu Berube" }],
+  "location": {
+    "country": "Canada",
+    "city": "Montreal",
+    "coordinates": { "latitude": 45.50884, "longitude": -73.58781 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00-05:00",
+    "end": "2011-12-03T17:00:00-05:00"
+  }
+}

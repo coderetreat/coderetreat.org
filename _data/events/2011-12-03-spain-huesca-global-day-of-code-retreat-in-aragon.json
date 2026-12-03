@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Aragón",
+  "description": "Global Day of Code Retreat in Aragón",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-arag-n",
+  "spoken_language": "",
+  "moderators": [{ "name": "Guillermo Caudevilla Laliena" }],
+  "location": {
+    "country": "Spain",
+    "city": "Huesca",
+    "coordinates": { "latitude": 42.13615, "longitude": -0.4087 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00+01:00",
+    "end": "2011-12-03T19:00:00+01:00"
+  }
+}

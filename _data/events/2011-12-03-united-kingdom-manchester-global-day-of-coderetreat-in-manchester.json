@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Manchester",
+  "description": "A coderetreat. In Manchester. As part of the Global Day.\n\nVenue TBC.\n\nPlease go to our Eventbrite page to sign up.",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-manchester",
+  "spoken_language": "",
+  "moderators": [{ "name": "Kevn Rutherford" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Manchester",
+    "coordinates": { "latitude": 53.48095, "longitude": -2.23743 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00+00:00",
+    "end": "2011-12-03T17:30:00+00:00"
+  }
+}

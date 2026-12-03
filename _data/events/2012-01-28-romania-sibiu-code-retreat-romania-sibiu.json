@@ -1,0 +1,16 @@
+{
+  "title": "Code retreat Romania-Sibiu",
+  "description": "Lovers of clean code, pair programming and TDD, we are pleased to announce a Code Retreat event for you.\nWe will focus on writing beautiful code without the pressure of a solution delivery. Here are more details about what Code Retreat means.\nTo help us in organizing the event, those willing to participate, please confirm at costin.morariu@yahoo.com.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-romania-sibiu",
+  "spoken_language": "",
+  "moderators": [{ "name": "Costin Morariu, Andrei Olar" }],
+  "location": {
+    "country": "Romania",
+    "city": "Sibiu",
+    "coordinates": { "latitude": 45.8, "longitude": 24.15 }
+  },
+  "date": {
+    "start": "2012-01-28T08:30:00+02:00",
+    "end": "2012-01-28T17:30:00+02:00"
+  }
+}

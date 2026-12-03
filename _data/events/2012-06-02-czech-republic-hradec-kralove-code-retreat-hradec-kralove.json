@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Hradec Králové",
+  "description": "Code Retreat\n\nMore information: http://coderetreat.cz/\n\nRegistration: http://srazy.info/coderetreat/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-hradec-kr-lov",
+  "spoken_language": "",
+  "moderators": [{ "name": "Miroslav Bajtoš" }],
+  "location": {
+    "country": "Czech Republic",
+    "city": "Hradec Králové",
+    "coordinates": { "latitude": 50.20923, "longitude": 15.83277 }
+  },
+  "date": {
+    "start": "2012-06-02T08:00:00+02:00",
+    "end": "2012-06-02T18:00:00+02:00"
+  }
+}

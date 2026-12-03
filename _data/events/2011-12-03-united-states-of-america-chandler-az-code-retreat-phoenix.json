@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Phoenix",
+  "description": "Come join us for Code Retreat Phoenix at Gangplank!\n\nWe will be following the standard Code Retreat format, so come prepared to meet and work with new programmers, practice TDD, and learn about the Game of Life!:\nStructure\nCoderetreat has an established, time-tested format that is optimized for focused practice.\n\nProblem: Conway's Game of Life\nLength of Session: 45 minutes\nDuration: 10 am to 7pm\nPair-programming is necessary, as the knowledge transfer contained in that activity is essential to the practice\nPrefer using Test-Driven Development (TDD)\nAfter each session, pairs should be swapped\nAfter each session, code must be deleted, not put in a branch, not stashed, just deleted with no trace left",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-phoenix",
+  "spoken_language": "",
+  "moderators": [{ "name": "Nick Vaidyanathan" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Chandler, AZ",
+    "coordinates": { "latitude": 33.30616, "longitude": -111.84125 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00-07:00",
+    "end": "2011-12-03T19:00:00-07:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Tel Aviv, Israel",
+  "description": "Global day of Code retreat in Israel, Sponsored by the eBay Israel Social Center",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-tel-aviv-israel",
+  "spoken_language": "",
+  "moderators": [{ "name": "Yonatan Bergman" }],
+  "location": {
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "coordinates": { "latitude": 32.08088, "longitude": 34.78057 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+02:00",
+    "end": "2011-12-03T23:59:00+02:00"
+  }
+}

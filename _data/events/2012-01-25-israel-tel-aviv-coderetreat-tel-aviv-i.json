@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Tel-Aviv I",
+  "description": "Code retreat is a day-long, intensive practice event, focusing on the fundamentals of software developement and design. By providing developers the opportunity to take a part in focused practice, awa …",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-tel-aviv-i",
+  "spoken_language": "",
+  "moderators": [{ "name": "Uri Lavi" }],
+  "location": {
+    "country": "Israel",
+    "city": "Tel Aviv",
+    "coordinates": { "latitude": 32.08088, "longitude": 34.78057 }
+  },
+  "date": {
+    "start": "2012-01-25T09:00:00+02:00",
+    "end": "2012-01-25T17:00:00+02:00"
+  }
+}

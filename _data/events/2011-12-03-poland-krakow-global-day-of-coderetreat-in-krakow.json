@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Kraków",
+  "description": "More details on the official page: http://coderetreat.sckrk.com/\n\nThe Global Day of Code Retreat was organized by SCKRK: Software Craftsmanship in Kraków",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-in-krak-w",
+  "spoken_language": "",
+  "moderators": [{ "name": "SCKRK" }],
+  "location": {
+    "country": "Poland",
+    "city": "Kraków",
+    "coordinates": { "latitude": 50.06143, "longitude": 19.93658 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00+01:00",
+    "end": "2011-12-03T17:00:00+01:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Codɘ Rɘtrɘat - Wroclaw 2k12",
+  "description": "CodeRetreat is full-day workshop event, during which developers are to improve their coding skills (problem solving, TDD etc.)\n\nCodeRetreat 2k12 Wroclaw starts 10 am on Saturday 20th of October. We will conduct couple of coding sessions. During each session you will focus on solving the same problem, but from a little bit different angle. Each session you’ll pair with another person (great opportunity to learn something new!). A retrospective is planned after each session. Code is being deleted after each session.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/cod-r-tr-at-wroclaw-2k12",
+  "spoken_language": "",
+  "moderators": [{ "name": "Paweł Łukasik" }],
+  "location": {
+    "country": "Poland",
+    "city": "Wrocław",
+    "coordinates": { "latitude": 51.10286, "longitude": 17.03006 }
+  },
+  "date": {
+    "start": "2012-10-20T08:30:00+02:00",
+    "end": "2012-10-20T19:00:00+02:00"
+  }
+}

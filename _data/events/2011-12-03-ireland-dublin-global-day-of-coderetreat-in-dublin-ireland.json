@@ -1,0 +1,16 @@
+{
+  "title": "Global day of Coderetreat in Dublin, Ireland",
+  "description": "Coderetreat in Dublin, Ireland",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-dublin-ireland",
+  "spoken_language": "",
+  "moderators": [{ "name": "José" }],
+  "location": {
+    "country": "Ireland",
+    "city": "Dublin",
+    "coordinates": { "latitude": 53.33306, "longitude": -6.24889 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00+00:00",
+    "end": "2011-12-03T18:00:00+00:00"
+  }
+}

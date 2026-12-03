@@ -1,0 +1,16 @@
+{
+  "title": "Pittsburgh Coderetreat",
+  "description": "Take a break from the summer fun and join us for a day of coding and learning!\n\nCoderetreat is a day-long, intensive practice event focused on the fundamentals of software development and design.The unique coderetreat format (which eliminates the pressure of 'getting things done' and focuses on practicing basic principles of good design) has proven to be a highly effective (and fun) means of skill improvement.\n\nYou only need to bring a laptop with the development tools you require to write code using your chosen programming languages.  A continental breakfast and lunch will be provided.\n\nCheck out coderetreat.org for further details on what to expect.\n\nRefundable Deposit\n\nThe $15.00 registration deposit will be refunded in full when:\n\nyou attend the event\n\nyou notify Jim Hurne by Sunday, April 15th that you are unable to attend\n\nAny funds not refunded will be used to fund local Coderetreats or donated to the Coderetreat Community Contribution Fund (c3f).\n\nThis event is hosted and sponsored by",
+  "url": "https://web.archive.org/http://coderetreat.org/events/pittsburgh-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jim Hurne" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Pittsburgh, PA",
+    "coordinates": { "latitude": 40.44062, "longitude": -79.99589 }
+  },
+  "date": {
+    "start": "2012-07-14T08:30:00-04:00",
+    "end": "2012-07-14T18:00:00-04:00"
+  }
+}

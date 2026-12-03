@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat Bielsko-Biała",
+  "description": "part of global coderetreat day event",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-bielsko-bia-a",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michał Czyż" }],
+  "location": {
+    "country": "Poland",
+    "city": "Bielsko-Biała",
+    "coordinates": { "latitude": 49.82245, "longitude": 19.04686 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00+01:00",
+    "end": "2012-12-08T23:59:00+01:00"
+  }
+}

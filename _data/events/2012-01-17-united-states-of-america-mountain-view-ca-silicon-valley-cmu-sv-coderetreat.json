@@ -1,0 +1,16 @@
+{
+  "title": "Silicon Valley - CMU-SV - Coderetreat",
+  "description": "This is a private invite event, if you would like to come to a future silicon valley code retreat, email todd.sedano@sv.cmu.edu",
+  "url": "https://web.archive.org/http://coderetreat.org/events/silicon-valley-cmu-sv-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Todd Sedano" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Mountain View, CA",
+    "coordinates": { "latitude": 37.38605, "longitude": -122.08385 }
+  },
+  "date": {
+    "start": "2012-01-17T09:00:00-08:00",
+    "end": "2012-01-17T17:00:00-08:00"
+  }
+}

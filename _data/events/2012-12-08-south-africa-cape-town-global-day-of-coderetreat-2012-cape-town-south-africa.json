@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Cape Town / South Africa",
+  "description": "http://coderetreat.org/profiles/blogs/announcing-global-day-of-coderetreat-2012\nIt's happening again! Throw away your code! For more awesome.\nWorldwide.\nWill host it at IL -- if attendees are fewer than 12. If we get bigger... will find somewhere great.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-cape-town-south-africa",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Campey" }],
+  "location": {
+    "country": "South Africa",
+    "city": "Cape Town",
+    "coordinates": { "latitude": -33.92584, "longitude": 18.42322 }
+  },
+  "date": {
+    "start": "2012-12-08T08:00:00+02:00",
+    "end": "2012-12-08T17:00:00+02:00"
+  }
+}

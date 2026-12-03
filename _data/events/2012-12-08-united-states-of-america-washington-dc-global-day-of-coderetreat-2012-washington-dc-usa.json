@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Washington, DC / USA",
+  "description": "Excella Consulting is excited to host the Global Day of Code retreat on Saturday December 8th  2012 in Arlington VA. This is a 1-day event being held simultaneously in over 200 cities around the world. For participants in the Washington DC area, this code retreat day will build on the topics covered in the DC Agile Engineering Conference on Friday December 7th and will focus on clean code, refactoring, unit testing, pair programming and TDD.\nCome with your laptop equipped with your favorite programming and unit testing environment. Be prepared to pair up, code, practice, learn, share and have fun!\nClick here to find out more info and to register",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-2012-washington-dc",
+  "spoken_language": "",
+  "moderators": [{ "name": "Excella Consulting" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Washington, DC",
+    "coordinates": { "latitude": 38.89511, "longitude": -77.03637 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00-05:00",
+    "end": "2012-12-08T23:59:00-05:00"
+  }
+}

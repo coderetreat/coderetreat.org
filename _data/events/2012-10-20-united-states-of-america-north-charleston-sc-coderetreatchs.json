@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreatCHS",
+  "description": "Coderetreat is a day-long, intensive practice event, focusing on the fundamentals of software development and design. By providing developers the opportunity to take part in focused practice, away from the pressures of 'getting things done', the coderetreat format has proven itself to be a highly effective means of skill improvement. Practicing the basic principles of modular and object-oriented design, developers can improve their ability to write code that minimizes the cost of change over time.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreatchs",
+  "spoken_language": "",
+  "moderators": [{ "name": "Tom Wilson" }],
+  "location": {
+    "country": "United States of America",
+    "city": "North Charleston, SC",
+    "coordinates": { "latitude": 32.85462, "longitude": -79.97481 }
+  },
+  "date": {
+    "start": "2012-10-20T08:00:00-04:00",
+    "end": "2012-10-20T17:00:00-04:00"
+  }
+}

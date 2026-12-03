@@ -1,0 +1,16 @@
+{
+  "title": "Global Day Of Coderetreat in Bologna Italy",
+  "description": "Global Day Of Coderetreat in Bologna Italy. Problem: Game of Life",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-bologna-italy",
+  "spoken_language": "",
+  "moderators": [{ "name": "martinovallara" }],
+  "location": {
+    "country": "Italy",
+    "city": "Bologna",
+    "coordinates": { "latitude": 44.49381, "longitude": 11.33875 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T17:00:00+01:00"
+  }
+}

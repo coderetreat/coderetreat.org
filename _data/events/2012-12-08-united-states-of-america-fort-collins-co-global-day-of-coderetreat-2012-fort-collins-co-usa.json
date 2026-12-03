@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Fort Collins, CO / USA",
+  "description": "A great day of practice in coderetreat-style, facilitated by Bill Tucker.\nYou'll get morning coffee / snacks, a fantastic lunch, and an afternoon kicker for a strong finish.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-fort-collins-co-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Derek Haynes" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Fort Collins, CO",
+    "coordinates": { "latitude": 40.58526, "longitude": -105.08442 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00-07:00",
+    "end": "2012-12-08T18:00:00-07:00"
+  }
+}

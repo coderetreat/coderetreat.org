@@ -1,0 +1,16 @@
+{
+  "title": "1. Coderetreat Softwerkskammer Düsseldorf",
+  "description": "Nach dem erfolgreichen Auftakt mit der ersten Open Space Konferenz derSoftwerkskammer Düsseldorf, organisieren wir nun einen Coderetreat!\nAnmeldungen bitte unter: http://coderetreat-dus-1.eventbrite.de/\nEin Coderetreat ist ein Workshop für Softwareentwickler, bei dem im Rahmen von 6 Sessions à 45 Minuten eine Programmieraufgabe mit unterschiedlichen Constraints bearbeitet wird. Die Programmiersprache ist dabei frei wählbar; entwickelt wird grundsätzlich zu zweit (Pair Programming) mit wechselnden Partnern und üblicherweise testgetrieben (TDD). Nach einer Session gibt es immer eine kurze Retrospektive in der man sichüber das Gelernte austauschen kann.\nMehr Lesestoff: http://coderetreat.org/facilitating/structure-of-a-coderetreat Warum sollte ich dahin gehen?\num moderne Softwareentwicklung zu erleben\num bekannte Techniken zu vertiefen und zu hinterfragen\num sich mit anderen Entwicklern auszutauschen\num alte Tools besser kennen zu lernen oder sich neue anzusehen\num Spaß zu haben!\n\nBitte bring einen Laptop mit funktionierender und getesteter Entwicklungsumgebungen für deine Programmiersprache(n) inklusive Framework für Unit-Tests mit. Wir wollen keine Zeit für Einrichtung\nverlieren. Solltest du kein Laptop haben, so kannst du vermutlich dann mit am Laptop deines Pairs sitzen. Das klappt natürlich nur,solange mehr als die Hälfte der Teilnehmer ein Laptop mit bringt.\nAblauf:  Samstag, 01.09.2012 von 9:00-17:30 Uhr  ab 8:30 Uhr gibt es Kaffee,  ca. 13:00 Uhr gemeinsames kostenfreies Mittagessen  ca. 17:15 Uhr Abschlussplenum  anschließend Networking bei einem gemütlichen Bierchen  organisiert wird das Coderetreat durch die Softwerkskammer Düsseldorf  Ort: google maps  innoQ Deutschland GmbH  Krischerstr. 100 D-40789 Monheim\nDie Location liegt leider etwas abseits des ÖPNV, sollte dies ein Hinderungsgrund sein, können wir evtl. eine Mitfahrgelegenheit organisieren. Bitte einfach melden und wir schauen, was sich machen lässt!  mit freundlicher Unterstützung durch :  innoQ und orchit",
+  "url": "https://web.archive.org/http://coderetreat.org/events/1-coderetreat-softwerkskammer-d-sseldorf",
+  "spoken_language": "",
+  "moderators": [{ "name": "Patrick Cornelißen (Softwerkskammer Düsseldorf)" }],
+  "location": {
+    "country": "Germany",
+    "city": "Düsseldorf",
+    "coordinates": { "latitude": 51.22319, "longitude": 6.77927 }
+  },
+  "date": {
+    "start": "2012-09-01T08:30:00+02:00",
+    "end": "2012-09-01T17:30:00+02:00"
+  }
+}

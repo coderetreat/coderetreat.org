@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Portugal",
+  "description": "Just wanted to let know of the code retreat event happening this Saturday in Oporto, Portugal.\nCheck the details at http://agilept.org/meetups/coderetreat2012",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-portugal",
+  "spoken_language": "",
+  "moderators": [{ "name": "José Mota" }],
+  "location": {
+    "country": "Portugal",
+    "city": "Porto",
+    "coordinates": { "latitude": 41.1485, "longitude": -8.61097 }
+  },
+  "date": {
+    "start": "2012-09-29T09:00:00+01:00",
+    "end": "2012-09-29T19:00:00+01:00"
+  }
+}

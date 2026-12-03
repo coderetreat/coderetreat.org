@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Lyon",
+  "description": "Le 31 mars 2012 de 8h30 à 18h30, EPITECH hébergera le premier Code Retreat lyonnais, un évènement proposé par le CARA Lyon, le Lyon JUG et le Ruby UG Lyon.\nPour faciliter cette journée, nous aurons le privilège d'être coachés par Antoine Vernois etFranck Verrot, 2 Software Craftsman et développeurs engagés.\nSi vous savez déjà ce qu'est un Code Retreat, allez directement vous inscrire ici (nombre de places limitées à 30) : http://www.weezevent.com/Code-Retreat-Lyon.\nLe site de l'évènement : http://talondagile.fr/blog/2012/02/code-retreat-a-lyon-le-31-mars-2012/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-lyon",
+  "spoken_language": "",
+  "moderators": [{ "name": "CARA Lyon, Lyon JUG, Ruby UG Lyon" }],
+  "location": {
+    "country": "France",
+    "city": "Lyon",
+    "coordinates": { "latitude": 45.74906, "longitude": 4.84789 }
+  },
+  "date": {
+    "start": "2012-03-31T08:00:00+02:00",
+    "end": "2012-03-31T18:30:00+02:00"
+  }
+}

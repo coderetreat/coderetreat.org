@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Taiyuan / China",
+  "description": "首次在中国太原组织 Global Day of Coderetreat，��体详情请看： http://qclubchina.org/2012-12-08-coderetreat-taiyuan/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-taiyuan-china",
+  "spoken_language": "",
+  "moderators": [{ "name": "Chai Feng" }],
+  "location": {
+    "country": "China",
+    "city": "Taiyuan",
+    "coordinates": { "latitude": 37.86944, "longitude": 112.56028 }
+  },
+  "date": {
+    "start": "2012-12-08T00:00:00+08:00",
+    "end": "2012-12-08T23:59:00+08:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Melbourne, Australia",
+  "description": "Global coderetreat",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-melbourne-australia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Andy Marks and Brian Guthrie" }],
+  "location": {
+    "country": "Australia",
+    "city": "Melbourne",
+    "coordinates": { "latitude": -37.814, "longitude": 144.96332 }
+  },
+  "date": {
+    "start": "2011-12-03T08:30:00+11:00",
+    "end": "2011-12-03T18:00:00+11:00"
+  }
+}

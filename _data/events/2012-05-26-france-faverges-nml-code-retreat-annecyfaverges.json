@@ -1,0 +1,16 @@
+{
+  "title": "NML Code Retreat - Annecy/Faverges",
+  "description": "No Mainstream Language Code Retreat\n- 3 days long (26,27,28 May)\n- in the mountains\n- no mainstream language. We'll use Smalltalk (Pharo + Amber),  Haskell and Clojure. The goal is to discover new pa …",
+  "url": "https://web.archive.org/http://coderetreat.org/events/nml-code-retreat-annecy-faverges",
+  "spoken_language": "",
+  "moderators": [{ "name": "Club Agile Rhône Alpes 74" }],
+  "location": {
+    "country": "France",
+    "city": "Faverges",
+    "coordinates": { "latitude": 45.74752, "longitude": 6.29297 }
+  },
+  "date": {
+    "start": "2012-05-26T16:00:00+02:00",
+    "end": "2012-05-28T15:00:00+02:00"
+  }
+}

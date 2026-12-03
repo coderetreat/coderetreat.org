@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat - Bielsko-Biala, Poland",
+  "description": "one day-long, intensive practice event",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-bielsko-bia-a",
+  "spoken_language": "",
+  "moderators": [{ "name": "selleo.com" }],
+  "location": {
+    "country": "Poland",
+    "city": "Bielsko-Biała",
+    "coordinates": { "latitude": 49.82245, "longitude": 19.04686 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00+01:00",
+    "end": "2011-12-03T23:00:00+01:00"
+  }
+}

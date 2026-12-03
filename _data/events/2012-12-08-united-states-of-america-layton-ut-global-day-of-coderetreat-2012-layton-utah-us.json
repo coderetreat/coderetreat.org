@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Layton, Utah / US",
+  "description": "This year pluralsight is hosting 2 Coderetreats: one at our Lehi office and one at our Layton office.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-layton-utah-us",
+  "spoken_language": "",
+  "moderators": [{ "name": "David Adsit" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Layton, UT",
+    "coordinates": { "latitude": 41.06022, "longitude": -111.97105 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00-07:00",
+    "end": "2012-12-08T19:00:00-07:00"
+  }
+}

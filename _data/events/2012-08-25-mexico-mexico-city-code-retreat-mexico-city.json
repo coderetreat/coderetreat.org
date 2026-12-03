@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat @ Mexico City",
+  "description": "Favor de inscribirse a través de stagehq: https://coderetreat.stagehq.com/events/1643\nPlease, register via stagehq: https://coderetreat.stagehq.com/events/1643",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-mexico-city",
+  "spoken_language": "",
+  "moderators": [{ "name": "Erick Camacho, Agustín Ramos, Alfredo Chavez" }],
+  "location": {
+    "country": "Mexico",
+    "city": "Mexico City",
+    "coordinates": { "latitude": 19.42847, "longitude": -99.12766 }
+  },
+  "date": {
+    "start": "2012-08-25T10:00:00-05:00",
+    "end": "2012-08-25T18:00:00-05:00"
+  }
+}

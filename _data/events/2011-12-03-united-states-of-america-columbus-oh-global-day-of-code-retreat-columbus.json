@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat Columbus",
+  "description": "This is the Columbus, Ohio, edition of Global Day of CodeRetreat, being held at the EdgeCase Columbus office.\n\nLocation & Food sponsor: EdgeCase\nFacilitator: Justin Searls",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-columbus",
+  "spoken_language": "",
+  "moderators": [{ "name": "Justin Searls" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Columbus, OH",
+    "coordinates": { "latitude": 39.96118, "longitude": -82.99879 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-05:00",
+    "end": "2011-12-03T23:59:00-05:00"
+  }
+}

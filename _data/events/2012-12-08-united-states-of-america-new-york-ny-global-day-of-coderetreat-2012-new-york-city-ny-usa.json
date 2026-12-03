@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - New York CIty, NY / USA",
+  "description": "Global Coderetreat for NYC",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-new-york-city",
+  "spoken_language": "",
+  "moderators": [{ "name": "Adam Leonard, Jeff Baird, and Michael Hoffman" }],
+  "location": {
+    "country": "United States of America",
+    "city": "New York, NY",
+    "coordinates": { "latitude": 40.71427, "longitude": -74.00597 }
+  },
+  "date": {
+    "start": "2012-12-08T08:00:00-05:00",
+    "end": "2012-12-08T18:00:00-05:00"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "CodeRetreat Riga",
+  "description": "The Latvian ruby on rails comunity is organizing the first code retreat event in the baltics\n\nMore details on http://www.meetup.com/ruby-on-rails-latvia/events/46422462/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-riga",
+  "spoken_language": "",
+  "moderators": [{ "name": "Valdis Pornieks" }],
+  "location": {
+    "country": "Latvia",
+    "city": "Riga",
+    "coordinates": { "latitude": 56.946, "longitude": 24.10589 }
+  },
+  "date": {
+    "start": "2012-01-21T09:00:00+02:00",
+    "end": "2012-01-21T18:00:00+02:00"
+  }
+}

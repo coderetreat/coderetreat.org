@@ -1,0 +1,16 @@
+{
+  "title": "Code Retreat Hamamatsu",
+  "description": "A Code Retreat will be held as a part of a university class.\nSorry this event is not public.  Please contact the facilitator��if you want to watch the event.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-hamamatsu",
+  "spoken_language": "",
+  "moderators": [{ "name": "Kiro HARADA" }],
+  "location": {
+    "country": "Japan",
+    "city": "Hamamatsu",
+    "coordinates": { "latitude": 34.7, "longitude": 137.73333 }
+  },
+  "date": {
+    "start": "2012-06-16T09:00:00+09:00",
+    "end": "2012-06-16T17:30:00+09:00"
+  }
+}

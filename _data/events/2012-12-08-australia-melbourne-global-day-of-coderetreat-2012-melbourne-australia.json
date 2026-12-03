@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Melbourne / Australia",
+  "description": "We are happy to be running a Global Coderetreat day in Melbourne!\nPlease register at the GDCR Melb 2012 registration page so we can know numbers for catering, make sure we have enough space, etc!",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-melbourne-australia",
+  "spoken_language": "",
+  "moderators": [{ "name": "Korny Sietsma" }],
+  "location": {
+    "country": "Australia",
+    "city": "Melbourne",
+    "coordinates": { "latitude": -37.814, "longitude": 144.96332 }
+  },
+  "date": {
+    "start": "2012-12-08T08:30:00+11:00",
+    "end": "2012-12-08T18:00:00+11:00"
+  }
+}

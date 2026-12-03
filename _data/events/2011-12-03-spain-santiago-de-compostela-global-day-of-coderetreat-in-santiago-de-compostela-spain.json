@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Santiago de Compostela, Spain",
+  "description": "Santiago de Compostela's entry for the Global Day of CodeRetreat\nOrganized by agile-Galicia.\n\nRegister here",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-santiago-de-compostela-spain",
+  "spoken_language": "",
+  "moderators": [{ "name": "pepellou" }],
+  "location": {
+    "country": "Spain",
+    "city": "Santiago de Compostela",
+    "coordinates": { "latitude": 42.88052, "longitude": -8.54569 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

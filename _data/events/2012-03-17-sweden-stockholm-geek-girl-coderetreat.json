@@ -1,0 +1,16 @@
+{
+  "title": "Geek Girl Coderetreat",
+  "description": "Join us for the first Geek Girl Coderetreat!\n\nOn March 17th Valtech will host this \"by girls for girls\" Coderetreat in Stockholm.\n\nCoderetreat is a day-long, intensive practice event, focusing on the fundamentals of software development and design. Youʼll get the opportunity to take part in focused practice, away from the pressures of 'getting things done'. The coderetreat format has proven itself to be a highly effective means of skill improvement for software developers. Practicing the basic principles of modular and object-oriented design, you can improve your ability to write code that minimizes the cost of change over time.\n\nThis event, sponsored by Valtech, will be facilitated by Emily Bache\n\nFor more info and registration, check out http://geekgirlcoderetreatsthlm.eventbrite.com/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/geek-girl-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "emily bache" }],
+  "location": {
+    "country": "Sweden",
+    "city": "Stockholm",
+    "coordinates": { "latitude": 59.32938, "longitude": 18.06871 }
+  },
+  "date": {
+    "start": "2012-03-17T08:45:00+01:00",
+    "end": "2012-03-17T17:00:00+01:00"
+  }
+}

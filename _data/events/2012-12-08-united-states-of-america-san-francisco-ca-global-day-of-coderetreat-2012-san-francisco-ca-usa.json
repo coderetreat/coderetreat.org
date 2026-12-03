@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - San Francisco, CA / USA",
+  "description": "Be excited! Be Excited!\nThe Rackspace SFO office is at 620 Folsom St, near 2nd St.\nNote the start time of 10am --- it is a Saturday after all. We'll still get in a good number of sessions, retrospectives, lunch and a closing circle.\nBased on the RSVP listed here, I expect a small and tailorable event. See you then!\nLucy.\nDay of details:\nThe official hashtag is #gdcr12 might as well hashtag #coderetreat, too.\nIRC hangout is #coderetreat on irc.freenode.net\nKick off at 10am --- I'll be there at 9.30 setting things up, making sure there is coffee and food, etc, so it's ok to come a little early.\nMore details: https://docs.google.com/presentation/pub?id=1FBxTLfJN8-b_WtQ-AILoNC8t7ztuhpO9pPiCO_DHdTg&start=false&loop=false&delayms=3000",
+  "url": "https://web.archive.org/http://coderetreat.org/events/san-francisco-global-code-retreat-day-at-rackspace-san-francisco",
+  "spoken_language": "",
+  "moderators": [{ "name": "lucy mendel" }],
+  "location": {
+    "country": "United States of America",
+    "city": "San Francisco, CA",
+    "coordinates": { "latitude": 37.77493, "longitude": -122.41942 }
+  },
+  "date": {
+    "start": "2012-12-08T10:00:00-08:00",
+    "end": "2012-12-08T17:00:00-08:00"
+  }
+}

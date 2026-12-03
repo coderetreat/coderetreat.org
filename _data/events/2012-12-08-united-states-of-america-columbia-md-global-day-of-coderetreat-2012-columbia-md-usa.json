@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Columbia, MD / USA",
+  "description": "Coderetreat is a day-long, intensive practice event, focusing on the fundamentals of software development and design. By providing developers the opportunity to take part in focused practice, away from the pressures of 'getting things done', the coderetreat format has proven itself to be a highly effective means of skill improvement. Practicing the basic principles of modular and object-oriented design, developers can improve their ability to write code that minimizes the cost of change over time.\nRegistration is open and can be found on Eventbrite: http://mdgdcr2012.eventbrite.com",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-columbia-md-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Riverstone Enterprise Solutions" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Columbia, MD",
+    "coordinates": { "latitude": 39.24038, "longitude": -76.83942 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00-05:00",
+    "end": "2012-12-08T17:00:00-05:00"
+  }
+}

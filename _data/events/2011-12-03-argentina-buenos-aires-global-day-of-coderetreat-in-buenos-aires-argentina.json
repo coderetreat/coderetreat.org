@@ -1,0 +1,23 @@
+{
+  "title": "Global Day of Coderetreat in Buenos Aires, Argentina",
+  "description": "¿Quieres compartir un día con colegas aprendiendo y enseñando en un entorno relajado?\nParticipá en el Global Day of Coderetreat, un evento que conecta a los desarrolladores de todo el mundo.\nKleer y …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-buenos-aires-argentina",
+  "spoken_language": "",
+  "moderators": [
+    {
+      "name": "Kleer LA"
+    }
+  ],
+  "location": {
+    "country": "Argentina",
+    "city": "Buenos Aires",
+    "coordinates": {
+      "latitude": -34.61315,
+      "longitude": -58.37723
+    }
+  },
+  "date": {
+    "start": "2011-12-03T09:30:00-03:00",
+    "end": "2011-12-03T16:00:00-03:00"
+  }
+}

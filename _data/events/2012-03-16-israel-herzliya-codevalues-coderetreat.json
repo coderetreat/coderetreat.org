@@ -1,0 +1,16 @@
+{
+  "title": "CodeValue's CodeRetreat",
+  "description": "@ironshay and @arielbh are facilitating an internal CodeRetreat for CodeValue. (our first time)\nExpected are around 14 people to participate.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/codevalue-s-coderetreat",
+  "spoken_language": "",
+  "moderators": [{ "name": "Ariel Ben Horesh" }],
+  "location": {
+    "country": "Israel",
+    "city": "Herzliya",
+    "coordinates": { "latitude": 32.16627, "longitude": 34.82536 }
+  },
+  "date": {
+    "start": "2012-03-16T08:30:00+02:00",
+    "end": "2012-03-16T16:00:00+02:00"
+  }
+}

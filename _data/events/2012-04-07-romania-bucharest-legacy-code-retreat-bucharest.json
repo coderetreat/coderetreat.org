@@ -1,0 +1,16 @@
+{
+  "title": "Legacy code retreat, Bucharest",
+  "description": "Details and registration for this event are here.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/legacy-code-retreat-bucharest",
+  "spoken_language": "",
+  "moderators": [{ "name": "Adi Bolboaca" }],
+  "location": {
+    "country": "Romania",
+    "city": "Bucharest",
+    "coordinates": { "latitude": 44.43225, "longitude": 26.10626 }
+  },
+  "date": {
+    "start": "2012-04-07T09:00:00+03:00",
+    "end": "2012-04-07T17:00:00+03:00"
+  }
+}

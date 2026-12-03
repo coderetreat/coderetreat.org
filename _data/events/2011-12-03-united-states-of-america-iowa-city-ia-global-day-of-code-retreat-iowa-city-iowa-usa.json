@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat, Iowa City, Iowa, USA",
+  "description": "Global Day of Coderetreat, hosted in the heart of downtown Iowa City, IA, at the Cramer Development offices.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-iowa-city-iowa-usa",
+  "spoken_language": "",
+  "moderators": [{ "name": "Brian Cobb" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Iowa City, IA",
+    "coordinates": { "latitude": 41.66113, "longitude": -91.53017 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00-06:00",
+    "end": "2011-12-03T17:00:00-06:00"
+  }
+}

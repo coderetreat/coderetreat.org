@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Copenhagen",
+  "description": "Global Day of Coderetreat is about appreciating and improving the software craft.\nThe Copenhagen edition will be held at the AppHarbor office in Founders House. AppHarbor will sponsor lunch for the a …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-copenhagen",
+  "spoken_language": "",
+  "moderators": [{ "name": "Troels Thomsen" }],
+  "location": {
+    "country": "Denmark",
+    "city": "Copenhagen",
+    "coordinates": { "latitude": 55.67594, "longitude": 12.56553 }
+  },
+  "date": {
+    "start": "2011-12-03T10:00:00+01:00",
+    "end": "2011-12-03T18:00:00+01:00"
+  }
+}

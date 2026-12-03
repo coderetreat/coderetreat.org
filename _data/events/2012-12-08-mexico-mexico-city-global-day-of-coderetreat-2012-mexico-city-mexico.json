@@ -1,0 +1,20 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Mexico City / Mexico",
+  "description": "What is Global Day of Coderetreat?\nGlobal Day of Coderetreat es un evento que se realiza en diferentes ciudades del mundo para celebrar nuestra pasión por el desarrollo del software.\nMás información: http://globalday.coderetreat.org/\n\nAcerca del Coderetreat\nCode Retreat es todo un dia de practica intensiva enfocada en las bases del diseño y desarrollo de software.\nEl formato único del evento (que elimina la presión de 'terminar a como de lugar' y se enfoca en practicar los principios básicos de buen diseño) es una manera muy efectiva (y divertida) de mejorar tus habilidades.\nPor el hecho de que únicamente se enfoca solo en principios de diseño y comportamiento, no importa cual sea tu lenguaje de programación predilecto. Los ejercicios pueden llevarse a cabo con Ruby, Java, Smalltalk, C++, C#, con lo que te sientas cómodo, siempre y cuando traigas tu equipo con el ambiente de desarrollo preparado para ello.\nToma en cuenta también que por la diversidad de los asistentes, puede que termines programando en par con alguien que no utiliza tu lenguaje. No te apures por esto, recuerda que lo importante es el diseño y el comportamiento, no la sintaxis.\nEl evento es para todos. Para desarrolladores experimentados que quieren compartir su experiencia y para desarrolladores nuevos dispuestos a aprender mas acerca del desarrollo de Software.\nPara asistir, es necesario que lleves tu equipo de computo preparado para programar. Los alimentos y bebidas van por nuestra cuenta. También toma en cuenta que vamos a estar ahi prácticamente todo un día, ve preparado.\nCon el apoyo de: Artesanos de Software,Blue Touch,Kwotion,Recursivo,SynergyJ\n\nRegistro en eventbrite",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-2012-mexico-city",
+  "spoken_language": "",
+  "moderators": [
+    {
+      "name": "Agustiin Ramos,Alcides Flores, Alfredo Chavez,Daniel Ramos, Jose J Reyes"
+    }
+  ],
+  "location": {
+    "country": "Mexico",
+    "city": "Mexico City",
+    "coordinates": { "latitude": 19.42847, "longitude": -99.12766 }
+  },
+  "date": {
+    "start": "2012-12-08T10:00:00-06:00",
+    "end": "2012-12-08T18:00:00-06:00"
+  }
+}

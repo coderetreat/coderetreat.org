@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat London",
+  "description": "http://linkd.in/RjjEiM",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-london",
+  "spoken_language": "",
+  "moderators": [{ "name": "Marton Meszaros" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "London",
+    "coordinates": { "latitude": 51.50853, "longitude": -0.12574 }
+  },
+  "date": {
+    "start": "2012-09-29T10:00:00+01:00",
+    "end": "2012-09-29T18:30:00+01:00"
+  }
+}

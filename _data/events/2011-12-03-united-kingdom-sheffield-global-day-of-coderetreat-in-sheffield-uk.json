@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat in Sheffield, UK",
+  "description": "Details and registration are here: http://globalcoderetreat2011-sheffield.eventbrite.co.uk",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-sheffield-uk",
+  "spoken_language": "",
+  "moderators": [{ "name": "Chris Murray" }],
+  "location": {
+    "country": "United Kingdom",
+    "city": "Sheffield",
+    "coordinates": { "latitude": 53.38297, "longitude": -1.4659 }
+  },
+  "date": {
+    "start": "2011-12-03T11:45:00+00:00",
+    "end": "2011-12-03T19:00:00+00:00"
+  }
+}

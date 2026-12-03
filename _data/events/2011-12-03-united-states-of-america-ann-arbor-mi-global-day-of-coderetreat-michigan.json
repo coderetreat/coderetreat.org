@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat - Michigan",
+  "description": "Michigan's Global Day of CodeRetreat.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-michigan",
+  "spoken_language": "",
+  "moderators": [{ "name": "Daniel Davis" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Ann Arbor, MI",
+    "coordinates": { "latitude": 42.27756, "longitude": -83.74088 }
+  },
+  "date": {
+    "start": "2011-12-03T09:00:00-05:00",
+    "end": "2011-12-03T17:00:00-05:00"
+  }
+}

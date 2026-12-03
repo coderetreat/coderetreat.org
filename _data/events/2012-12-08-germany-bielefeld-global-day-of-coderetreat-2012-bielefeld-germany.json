@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Bielefeld / Germany",
+  "description": "http://gdcr12-bielefeld.eventbrite.de/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-coderetreat-bielefeld",
+  "spoken_language": "",
+  "moderators": [{ "name": "Martin Klose" }],
+  "location": {
+    "country": "Germany",
+    "city": "Bielefeld",
+    "coordinates": { "latitude": 52.03333, "longitude": 8.53333 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00+01:00",
+    "end": "2012-12-08T17:00:00+01:00"
+  }
+}

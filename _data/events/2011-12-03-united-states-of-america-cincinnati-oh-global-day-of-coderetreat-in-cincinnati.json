@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of CodeRetreat in Cincinnati",
+  "description": "Cincinnati's entry for the Global Day of CodeRetreat\n\nGDOCR Cincy\n\nSign up at http://www.meetup.com/TechLife-Cincinnati/events/31993012/",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-coderetreat-in-cincinnati",
+  "spoken_language": "",
+  "moderators": [{ "name": "markhaskamp" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Cincinnati, OH",
+    "coordinates": { "latitude": 39.12711, "longitude": -84.51439 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00-05:00",
+    "end": "2011-12-03T23:59:00-05:00"
+  }
+}

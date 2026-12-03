@@ -1,0 +1,16 @@
+{
+  "title": "Coderetreat Vienna, May 2012",
+  "description": "The second coderetreat in Vienna",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetrea-vienna-may-2012",
+  "spoken_language": "",
+  "moderators": [{ "name": "Michael Mike Leber" }],
+  "location": {
+    "country": "Austria",
+    "city": "Vienna",
+    "coordinates": { "latitude": 48.20849, "longitude": 16.37208 }
+  },
+  "date": {
+    "start": "2012-05-05T08:00:00+02:00",
+    "end": "2012-05-05T17:00:00+02:00"
+  }
+}

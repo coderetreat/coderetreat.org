@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Code Retreat in Lugano",
+  "description": "Lugano Switzerland will be taking part in the Global Day of Code Retreat. Lugano is easily accessible from Zürich and Milan, so please join us if you are in the area.\n\nFor more information about th …",
+  "url": "https://web.archive.org/web/20120118221548/http://coderetreat.ning.com/events/global-day-of-code-retreat-in-lugano",
+  "spoken_language": "",
+  "moderators": [{ "name": "Hamlet D'Arcy" }],
+  "location": {
+    "country": "Switzerland",
+    "city": "Lugano",
+    "coordinates": { "latitude": 46.01008, "longitude": 8.96004 }
+  },
+  "date": {
+    "start": "2011-12-03T00:00:00+01:00",
+    "end": "2011-12-03T23:59:00+01:00"
+  }
+}

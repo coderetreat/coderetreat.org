@@ -1,0 +1,16 @@
+{
+  "title": "Code retreat Sibiu, Romania",
+  "description": "For details and RSVP please go here: http://www.meetup.com/The-Sibiu-Agile-Lean-Software-Meetup-Group/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/code-retreat-sibiu-romania",
+  "spoken_language": "",
+  "moderators": [{ "name": "Adi Bolboaca" }],
+  "location": {
+    "country": "Romania",
+    "city": "Sibiu",
+    "coordinates": { "latitude": 45.8, "longitude": 24.15 }
+  },
+  "date": {
+    "start": "2012-08-18T08:30:00+03:00",
+    "end": "2012-08-18T17:30:00+03:00"
+  }
+}

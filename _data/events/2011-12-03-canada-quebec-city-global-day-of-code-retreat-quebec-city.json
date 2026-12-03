@@ -1,0 +1,16 @@
+{
+  "title": "Global day of Code Retreat - Quebec City",
+  "description": "For all the details (website in french): http://coderetreatquebec.wordpress.com/\n\nTo Register for the event: http://gdcrquebec.eventbrite.com/\n\nOrganized by the Agile Community of Quebec: http://agilequebec.ca/",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-quebec-city",
+  "spoken_language": "",
+  "moderators": [{ "name": "Amélie Turgeon" }],
+  "location": {
+    "country": "Canada",
+    "city": "Quebec City",
+    "coordinates": { "latitude": 46.81228, "longitude": -71.21454 }
+  },
+  "date": {
+    "start": "2011-12-03T08:00:00-05:00",
+    "end": "2011-12-03T17:00:00-05:00"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Coderetreat Riga",
+  "description": "It is a day-long, intensive practice event, focusing on the fundamentals of software development and design. By providing developers the opportunity to take part in focused practice, away from the pressures of 'getting things done', the coderetreat format has proven itself to be a highly effective means of skill improvement. Practicing the basic principles of modular and object-oriented design, developers can improve their ability to write code that minimizes the cost of change over time. More: http://coderetreat.org/about\nLast time (http://www.agile-latvia.org/events/63792502/) some went all the way through 'TDD as if you meant it' and 'Object calisthenics' and were quite happy. This time we will do a classic coderetreat again, just choosing another problem to attack.",
+  "url": "https://web.archive.org/http://coderetreat.org/events/coderetreat-riga-1",
+  "spoken_language": "",
+  "moderators": [
+    { "name": "Aleksejs Truhans from 'Latvian Developers Network'" }
+  ],
+  "location": {
+    "country": "Latvia",
+    "city": "Riga",
+    "coordinates": { "latitude": 56.946, "longitude": 24.10589 }
+  },
+  "date": {
+    "start": "2012-09-22T09:30:00+03:00",
+    "end": "2012-09-22T16:30:00+03:00"
+  }
+}

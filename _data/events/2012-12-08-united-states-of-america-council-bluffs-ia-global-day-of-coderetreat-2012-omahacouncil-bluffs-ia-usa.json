@@ -1,0 +1,16 @@
+{
+  "title": "Global Day of Coderetreat 2012 - Omaha/Council Bluffs, IA / USA",
+  "description": "Come improve your testing, problem solving, and pair programming skills!  Explore new ways of thinking as you interact with fellow developers, programmers, and/or students in your community!  Lunch and snacks will be provided.\nIf you found your way here in search of the 2013 event, please sign up at:  http://coderetreat.org/events/global-day-of-coderetreat-2013-omaha-ne-council-bluffs-ia-usa",
+  "url": "https://web.archive.org/http://coderetreat.org/events/global-day-of-code-retreat-omaha-council-bluffs",
+  "spoken_language": "",
+  "moderators": [{ "name": "Jessica Codr" }],
+  "location": {
+    "country": "United States of America",
+    "city": "Council Bluffs, IA",
+    "coordinates": { "latitude": 41.26194, "longitude": -95.86083 }
+  },
+  "date": {
+    "start": "2012-12-08T09:00:00-06:00",
+    "end": "2012-12-08T17:00:00-06:00"
+  }
+}
