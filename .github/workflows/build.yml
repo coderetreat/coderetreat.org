@@ -17,6 +17,7 @@ jobs:
           node-version-file: ".nvmrc"
           cache: 'npm'
       - run: npm ci
+      - run: ./node_modules/.bin/cypress install
       - name: Prepare Test Data to be included in build
         run: npm run cypress:seed
       - name: Build JavaScript

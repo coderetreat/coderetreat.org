@@ -4,7 +4,7 @@ const util = require("util");
 const glob = require("glob").sync;
 const slug = require("slug").default;
 const { resolve, basename, dirname } = require("path");
-const { readFileSync, statSync, renameSync, existsSync } = require("fs");
+const { readFileSync, statSync, renameSync, existsSync, rmSync } = require("fs");
 const { ZonedDateTime, DateTimeFormatter } = require("@js-joda/core");
 const { Locale } = require("@js-joda/locale_en");
 const { event } = require("jquery");
@@ -30,8 +30,9 @@ const run = async () => {
     }
     const newFilePath = path.join(baseDir, newFilename);
     if (existsSync(newFilePath)) {
-      console.log(newFilePath, "exists, skipping");
-      throw oldFilename;
+      console.log(newFilePath, "exists, deleting");
+      rmSync(eventFile);
+      continue;
     }
     console.log(oldFilename, "renaming to", newFilename);
     renameSync(eventFile, newFilePath);
